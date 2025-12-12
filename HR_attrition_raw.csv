@@ -1,0 +1,1001 @@
+EmployeeID,Age,Gender,Department,JobRole,MonthlyIncome,YearsAtCompany,Education,JobSatisfaction,PerformanceRating,OverTime,MaritalStatus,NumCompaniesWorked,DistanceFromHome,TotalWorkingYears,TrainingTimesLastYear,PromotionLast5Years,HireDate,Attrition
+1521,24,Female,Research & Development,Sales Representative,20278,3,2,3,3,No,Single,2,36,44,5,0,30-09-2015,No
+1737,32,Male,Finance,Manufacturing Director,28059,5,4,2,3,No,Single,2,24,34,0,0,07-02-2017,No
+1740,52,Female,Research & Development,Laboratory Technician,23003,0,4,2,3,No,Married,2,46,9,4,1,10-03-2009,No
+1660,25,Male,Finance,Research Director,5622,2,3,1,3,No,Single,2,1,2,1,0,07-09-2022,Yes
+1411,27,Female,Marketing,Manager,15115,16,3,,3,No,Married,2,25,37,0,0,12-02-2008,No
+1678,39,Male,Finance,Manager,19115,36,3,4,3,Yes,Divorced,3,34,29,3,0,21-01-2024,No
+1626,32,Male,IT,Sales Executive,13717,31,3,2,3,No,Divorced,1,1,41,3,0,06-07-2013,No
+1513,52,Female,Sales,Human Resources,26351,4,1,2,3,No,Married,6,16,24,4,0,25-05-2009,Yes
+1859,51,Male,Human Resources,Sales Representative,21523,32,3,2,3,Yes,Married,4,21,37,3,0,28-12-2021,No
+1136,43,Female,Finance,Human Resources,14840,5,,,2,No,Single,6,49,32,1,0,09-07-2010,No
+1811,54,Female,Human Resources,Laboratory Technician,20165,32,4,3,2,No,Married,6,15,27,4,0,23-12-2012,No
+1076,31,Female,Sales,Human Resources,11236,12,4,3,3,No,Single,7,44,39,1,0,29-02-2008,No
+1636,27,Male,Finance,Research Director,9133,3,3,4,3,Yes,Married,5,13,42,3,1,29-07-2008,No
+1973,37,Male,Research & Development,Sales Representative,3699,27,1,3,4,No,Single,7,17,28,4,0,20-04-2023,Yes
+1938,37,Female,IT,Laboratory Technician,29790,31,3,3,3,Yes,Single,6,46,26,1,0,18-12-2010,No
+1899,43,Male,Marketing,Manager,26508,32,4,3,2,No,Single,6,10,15,3,0,31-05-2015,No
+1280,29,Male,Sales,Healthcare Representative,21968,0,2,3,4,No,Married,1,8,27,4,0,13-10-2019,Yes
+1883,24,Female,Human Resources,Research Scientist,8229,7,3,1,4,No,Married,2,7,42,1,0,01-04-2010,No
+1761,41,Male,Finance,Research Director,6532,11,4,1,4,No,Divorced,3,43,20,1,0,08-06-2017,No
+1319,50,Male,Sales,Sales Executive,8321,12,4,1,3,No,Single,2,26,18,2,0,01-02-2010,No
+1549,46,Male,Finance,Research Director,23114,28,3,1,3,No,Single,2,40,27,4,0,14-03-2006,No
+1174,47,Female,Marketing,Manufacturing Director,7728,18,4,2,3,No,Single,1,14,26,1,0,13-08-2014,Yes
+1371,45,Male,Research & Development,Research Scientist,22696,3,2,2,4,Yes,Married,7,8,44,0,0,14-08-2012,No
+1527,24,Male,Sales,Sales Executive,10841,19,3,3,3,Yes,Married,7,40,38,1,0,01-07-2010,No
+1210,28,Female,Marketing,Research Scientist,4851,2,4,3,3,Yes,Married,3,39,42,3,0,18-02-2009,No
+1235,48,Female,Finance,Sales Executive,26104,26,5,3,3,Yes,Married,2,41,25,0,0,17-12-2011,No
+1101,26,Female,Sales,Human Resources,17212,35,2,1,3,Yes,Single,3,36,4,5,0,23-07-2007,Yes
+1986,43,Female,Research & Development,Human Resources,27587,21,4,2,2,No,Divorced,0,47,18,2,0,11-09-2023,No
+1902,27,Female,Finance,Manager,4624,32,1,2,3,No,Divorced,4,1,14,3,0,07-02-2017,No
+1947,23,Male,Human Resources,Healthcare Representative,28056,16,3,4,3,No,Single,0,4,3,2,0,26-07-2006,No
+1346,59,Male,Finance,Sales Executive,15939,22,3,4,3,No,Single,1,27,11,3,0,04-02-2022,No
+1139,36,Female,Human Resources,Healthcare Representative,29875,17,3,3,4,No,Single,7,47,15,3,0,30-05-2012,No
+1621,38,Male,Research & Development,Human Resources,3258,37,4,3,3,No,Married,7,49,10,1,0,27-09-2012,No
+1499,35,Male,Human Resources,Manufacturing Director,2922,18,2,1,3,No,Single,0,33,37,0,0,19-02-2015,No
+1370,32,Female,Marketing,Manager,23942,39,3,2,3,No,Single,0,44,5,5,0,20-02-2011,Yes
+1198,32,Female,Marketing,Human Resources,17917,6,1,1,3,No,Married,1,4,12,3,0,08-08-2022,No
+1687,42,Female,Marketing,Laboratory Technician,8869,4,2,2,3,No,Married,2,36,9,3,0,01-10-2008,No
+1584,34,Female,IT,Manager,14859,29,3,4,3,No,Married,0,11,36,1,0,26-04-2021,No
+1901,19,Male,Marketing,Manager,6300,27,3,1,2,No,Married,7,18,42,0,0,19-01-2021,No
+1059,46,Male,Research & Development,Manager,19676,15,3,3,2,No,Single,4,16,3,1,1,15-12-2022,No
+1328,23,Female,Human Resources,Sales Executive,7129,3,4,2,3,No,Single,7,51,17,3,0,24-08-2015,No
+1096,28,Female,Research & Development,Healthcare Representative,19237,27,4,1,3,Yes,Married,2,55,20,2,0,04-07-2007,No
+1312,22,Female,Marketing,Manufacturing Director,7843,1,3,2,3,No,Single,2,9,33,0,0,02-03-2021,No
+1974,24,Male,Sales,Research Director,28977,12,3,3,4,No,Married,6,54,3,3,0,04-01-2024,No
+1299,18,Female,IT,Sales Executive,25697,7,3,2,2,No,Married,0,39,5,2,1,28-03-2018,No
+1277,50,Male,Research & Development,Sales Representative,25042,31,,1,3,No,Married,6,32,14,3,0,08-03-2014,No
+1924,28,Male,Finance,Laboratory Technician,27522,13,3,1,3,No,Married,4,17,4,3,0,23-09-2021,No
+1601,50,Male,Finance,Human Resources,29950,37,3,2,2,Yes,Divorced,5,11,35,0,0,03-08-2014,No
+1439,34,Male,IT,Laboratory Technician,17581,13,2,1,3,No,Divorced,6,3,7,0,0,25-09-2019,No
+1837,26,Female,Finance,Sales Executive,2965,2,1,4,3,No,Married,2,52,23,0,0,18-08-2020,No
+1570,57,Female,IT,Sales Representative,23329,33,3,4,3,No,Married,5,9,8,0,0,07-09-2019,No
+1879,44,Male,Sales,Sales Representative,2313,23,1,1,3,Yes,Divorced,1,56,7,4,0,11-04-2021,No
+1261,25,Male,Human Resources,Research Scientist,4307,17,3,2,3,Yes,Married,5,31,4,4,1,11-08-2009,No
+1578,55,Female,Marketing,Laboratory Technician,14708,5,2,1,4,No,Single,5,51,8,4,0,26-06-2007,No
+1023,56,Female,Research & Development,Laboratory Technician,13753,35,3,3,3,No,Married,5,32,30,2,1,07-05-2021,Yes
+1030,36,Female,IT,Healthcare Representative,10879,35,1,1,1,No,Single,4,1,6,3,0,03-07-2009,No
+1617,29,Female,Human Resources,Manager,7146,23,4,2,4,No,Married,2,54,15,2,0,17-03-2005,No
+1010,40,Male,Human Resources,Manufacturing Director,25663,15,,2,3,No,Single,0,21,35,5,0,11-06-2011,No
+1221,37,Male,Research & Development,Healthcare Representative,26826,12,3,4,3,Yes,Single,2,10,44,5,0,23-05-2012,No
+1820,19,Male,Sales,Healthcare Representative,19153,31,4,4,3,No,Married,7,51,29,2,1,03-11-2005,No
+1296,53,Male,Research & Development,Healthcare Representative,2139,5,3,4,4,No,Married,1,25,2,1,0,15-06-2009,No
+1054,38,Male,IT,Sales Executive,3387,33,3,4,3,Yes,Single,7,15,1,0,0,27-05-2023,No
+1542,26,Female,Sales,Human Resources,10386,12,2,2,3,No,Married,3,16,32,3,0,28-12-2019,No
+1209,50,Male,Research & Development,Manager,2884,25,3,3,2,No,Married,5,40,32,1,0,17-08-2021,No
+1604,52,Male,Marketing,Research Scientist,19045,17,4,2,3,No,Married,7,44,4,1,0,17-08-2015,No
+1692,57,Female,Research & Development,Human Resources,26807,33,3,3,3,No,Single,2,41,0,5,0,11-04-2006,Yes
+1662,19,Female,Marketing,Research Scientist,26093,19,4,1,3,Yes,Married,0,40,19,1,1,09-10-2022,No
+1866,52,Male,Finance,Healthcare Representative,22105,17,3,2,4,No,Single,3,32,29,0,0,17-11-2007,No
+1070,51,Male,Human Resources,Sales Executive,27459,5,4,1,3,No,Married,5,38,4,5,0,03-12-2009,No
+1543,25,Female,IT,Manager,24386,23,4,2,3,No,Divorced,1,58,34,4,0,17-02-2011,Yes
+1107,45,Male,Human Resources,Research Director,28600,31,2,3,3,Yes,Married,5,42,35,0,1,10-01-2013,No
+1493,43,Male,IT,Laboratory Technician,7775,13,3,2,3,Yes,Single,1,41,21,3,0,17-07-2009,No
+1590,51,Male,Sales,Sales Representative,4288,0,2,1,3,No,Single,6,23,23,1,0,28-12-2014,No
+1741,50,Male,Research & Development,Healthcare Representative,19400,35,4,2,3,No,Married,3,33,39,0,0,09-04-2008,No
+1292,58,Male,Research & Development,Healthcare Representative,11501,1,1,3,4,No,Married,7,38,20,3,0,09-11-2014,No
+1289,37,Female,Research & Development,Laboratory Technician,10149,33,3,2,3,No,Single,4,19,2,5,0,22-09-2007,No
+1652,26,Male,Human Resources,Laboratory Technician,3592,37,3,4,3,No,Married,6,3,20,5,0,17-11-2006,No
+1039,44,Female,Research & Development,Manufacturing Director,8023,9,3,1,3,No,Divorced,5,7,36,0,0,25-02-2018,No
+1589,53,Male,Marketing,Laboratory Technician,25704,19,2,2,3,No,Single,5,34,7,1,0,19-05-2014,No
+1307,41,Male,Sales,Research Director,,4,3,1,3,No,Married,7,8,43,4,0,24-05-2019,No
+1679,57,Male,IT,Sales Executive,3278,20,4,1,3,No,Divorced,5,41,14,5,0,04-03-2009,No
+1066,56,Female,IT,Research Director,16744,15,4,4,3,No,Married,6,58,4,1,0,23-05-2021,No
+1275,38,Female,Marketing,Sales Representative,7859,2,3,3,3,No,Married,0,24,28,4,0,16-05-2022,Yes
+1067,33,Male,IT,Manufacturing Director,2461,9,3,2,3,Yes,Divorced,2,56,39,2,1,04-03-2015,No
+1318,57,Female,Research & Development,Research Director,23354,18,3,2,3,No,Married,2,50,9,3,1,31-12-2010,Yes
+1548,39,Female,Research & Development,Healthcare Representative,8142,22,3,4,3,No,Single,7,5,31,2,0,28-08-2011,No
+1998,58,Male,IT,Sales Representative,23080,16,4,3,4,No,Single,2,47,18,2,0,09-07-2013,No
+1714,56,Male,IT,Sales Executive,28802,37,3,3,2,No,Single,6,1,2,1,0,18-03-2014,No
+1753,57,Female,Research & Development,Research Director,9687,0,3,,3,No,Married,5,52,44,4,0,20-03-2022,Yes
+1327,19,Male,Research & Development,Manufacturing Director,8887,28,3,1,4,No,Single,1,55,26,5,0,08-11-2022,No
+1382,57,Female,Marketing,Manufacturing Director,12882,24,3,3,3,No,Divorced,7,34,5,0,0,10-03-2016,No
+1451,56,Male,Sales,Laboratory Technician,22742,32,5,2,3,No,Single,1,55,37,4,0,04-10-2009,No
+1522,26,Female,IT,Healthcare Representative,23030,6,3,4,3,Yes,Married,0,1,19,2,0,02-08-2018,No
+1218,36,Female,Marketing,Healthcare Representative,3446,0,4,1,3,Yes,Single,2,52,40,1,0,09-03-2006,No
+1787,46,Male,Sales,Sales Executive,19088,1,2,2,3,No,Married,5,15,9,5,0,15-03-2013,No
+1436,41,Female,Research & Development,Manager,13316,32,3,1,4,No,Single,0,6,0,3,0,02-12-2013,No
+1764,33,Female,Human Resources,Manufacturing Director,10809,19,3,4,3,No,Married,2,48,43,5,0,25-11-2013,No
+1088,50,Male,Research & Development,Human Resources,5859,15,4,1,4,No,Single,3,50,0,0,0,14-06-2022,No
+1063,58,Female,Sales,Healthcare Representative,19897,2,2,2,3,No,Single,2,3,41,3,0,17-01-2010,No
+1826,46,Male,Human Resources,Research Scientist,6267,21,2,4,3,Yes,Married,5,45,27,1,0,02-07-2008,No
+1716,39,Male,Human Resources,Human Resources,7594,22,3,3,4,No,Married,3,57,25,2,0,24-04-2011,No
+1351,19,Male,Marketing,Manager,16027,1,3,1,3,No,Single,7,44,44,0,0,27-09-2014,No
+1936,24,Male,Finance,Human Resources,6448,19,4,3,3,No,Single,5,43,41,4,0,12-09-2008,No
+1256,46,Male,Research & Development,Laboratory Technician,3672,24,3,2,3,No,Single,1,16,17,1,0,05-07-2008,No
+1635,46,Male,Human Resources,Sales Representative,18708,4,1,3,3,No,Single,6,47,15,0,0,09-04-2005,No
+1644,50,Male,Marketing,Sales Executive,19070,31,3,2,3,No,Married,7,45,19,4,0,01-02-2022,No
+1554,59,Male,Human Resources,Sales Representative,17532,16,4,2,3,Yes,Married,6,10,8,1,0,31-12-2014,No
+1959,35,Male,Research & Development,Human Resources,26502,22,4,4,3,No,Divorced,6,37,32,0,1,17-03-2021,No
+1168,32,Male,IT,Healthcare Representative,11878,32,3,3,3,No,Married,6,32,39,5,0,14-02-2007,No
+1917,50,Male,Marketing,Laboratory Technician,8942,0,1,2,3,No,Single,5,1,26,2,0,20-03-2022,Yes
+1528,56,Female,Research & Development,Manufacturing Director,2750,33,3,1,4,No,Single,7,50,17,5,0,18-11-2018,No
+1823,45,Female,Research & Development,Human Resources,6177,5,2,2,3,Yes,Single,4,30,16,3,0,14-06-2006,No
+1985,45,Male,Human Resources,Sales Executive,10667,34,3,3,3,No,Single,3,9,39,2,0,17-07-2005,No
+1816,19,Female,Human Resources,Research Director,13411,35,4,1,3,No,Married,6,52,17,3,0,02-02-2011,No
+1086,22,Male,Research & Development,Laboratory Technician,25250,17,3,3,3,No,Married,7,58,31,2,0,30-05-2006,No
+1432,52,Male,Research & Development,Human Resources,11319,10,3,4,3,Yes,Married,5,22,40,1,0,19-12-2011,No
+1184,38,Female,Finance,Sales Executive,23846,7,2,4,2,Yes,Single,0,23,17,0,0,04-03-2023,No
+1978,32,Male,Finance,Human Resources,7762,24,4,2,3,No,Divorced,0,7,34,3,0,19-03-2005,No
+1534,42,Male,Sales,Sales Executive,4482,39,,1,4,No,Single,7,55,33,5,0,09-05-2017,No
+1294,40,Male,Research & Development,Human Resources,27827,2,3,1,3,Yes,Married,7,8,12,0,0,04-11-2018,No
+1892,39,Male,Human Resources,Sales Executive,5509,0,3,1,3,Yes,Single,1,56,6,4,0,10-01-2013,No
+1425,26,Male,Marketing,Research Director,8990,31,3,3,3,Yes,Single,5,47,6,5,0,27-12-2010,No
+1713,50,Male,Research & Development,Healthcare Representative,20504,22,2,2,3,No,Single,5,53,44,3,0,11-12-2014,No
+1260,51,Female,Human Resources,Laboratory Technician,29814,4,5,2,3,No,Married,7,14,1,5,0,09-01-2023,No
+1237,36,Male,Marketing,Sales Executive,25045,10,3,2,2,No,Married,3,11,27,3,0,28-06-2013,No
+1559,53,Female,Human Resources,Manager,5786,4,4,3,3,Yes,Married,2,15,41,4,0,15-11-2010,No
+1583,20,Female,Research & Development,Sales Representative,4103,28,3,1,3,Yes,Married,7,51,38,0,0,05-12-2011,No
+1445,45,Male,IT,Manufacturing Director,11947,30,4,2,3,Yes,Married,2,43,15,2,0,21-06-2006,No
+1867,53,Male,IT,Laboratory Technician,26693,9,3,2,3,Yes,Single,5,57,20,1,0,01-04-2021,No
+1800,18,Male,Marketing,Manager,5482,34,3,3,3,No,Single,3,6,8,0,0,12-05-2023,No
+1599,44,Male,Finance,Sales Representative,23571,1,4,4,3,No,Married,2,25,4,2,0,23-04-2017,No
+1849,43,Male,Research & Development,Human Resources,3679,6,4,2,3,No,Married,2,26,27,0,0,25-06-2006,No
+1265,42,Male,Finance,Human Resources,26857,3,4,2,2,No,Single,6,1,18,1,0,26-06-2008,Yes
+1995,44,Female,Human Resources,Research Scientist,7882,30,3,2,3,No,Single,7,28,4,0,0,09-12-2023,No
+1529,56,Male,Sales,Manager,4028,13,4,2,3,Yes,Single,5,24,6,2,0,10-03-2006,No
+1055,19,Male,Human Resources,Manufacturing Director,27269,34,4,3,3,Yes,Single,5,41,37,0,0,02-11-2020,No
+1120,36,Female,Finance,Sales Representative,24843,9,3,3,3,Yes,Single,0,53,41,3,0,28-11-2005,No
+1215,29,Male,Research & Development,Human Resources,8511,25,4,1,3,Yes,Single,6,44,20,3,0,17-08-2013,No
+1025,45,Male,Finance,Research Scientist,5344,30,3,4,3,No,Married,5,30,40,1,0,04-11-2017,No
+1072,37,Male,Research & Development,Research Director,6888,28,3,1,3,Yes,Single,6,48,24,2,0,31-07-2012,No
+1044,20,Male,Research & Development,Manufacturing Director,24627,23,3,4,3,No,Divorced,2,44,27,5,0,15-01-2018,No
+1247,35,Male,Sales,Research Scientist,28091,18,4,4,3,No,Single,1,41,15,4,0,25-06-2006,No
+1721,57,Male,Finance,Research Director,13603,12,1,3,2,No,Married,1,13,12,0,0,25-10-2020,No
+1281,38,Female,IT,Human Resources,22065,12,4,1,3,No,Single,2,17,19,4,0,08-04-2011,No
+1893,59,Male,Research & Development,Sales Executive,11083,27,3,3,4,Yes,Single,3,4,24,4,0,10-02-2020,Yes
+1914,42,Male,IT,Sales Representative,16683,7,3,3,3,No,Divorced,2,46,1,1,1,28-02-2016,No
+1810,19,Male,Research & Development,Research Scientist,20672,32,3,4,3,Yes,Single,7,43,13,0,0,16-11-2022,No
+1244,44,Male,IT,Manufacturing Director,11828,32,2,4,3,Yes,Married,7,8,35,2,0,24-02-2011,No
+1822,23,Male,Finance,Human Resources,26424,39,3,1,3,No,Single,1,16,31,3,0,22-10-2008,Yes
+1321,22,Female,Sales,Healthcare Representative,25539,39,3,3,3,No,Single,3,17,14,2,0,12-08-2008,No
+1643,38,Female,Human Resources,Sales Executive,21016,17,3,2,3,No,Married,4,24,12,5,1,03-06-2011,No
+1158,39,Female,IT,Research Scientist,5863,30,4,3,3,Yes,Single,5,1,41,3,0,07-01-2018,No
+1977,42,Female,Marketing,Sales Executive,6489,8,2,4,3,Yes,Divorced,6,2,43,2,0,21-06-2009,No
+1429,48,Female,Research & Development,Human Resources,26095,5,4,3,3,Yes,Divorced,1,1,0,0,0,28-12-2007,No
+1941,34,Male,Research & Development,Healthcare Representative,15135,17,3,3,3,No,Single,3,52,30,4,1,25-08-2012,No
+1462,49,Male,Marketing,Manager,21811,9,3,2,2,No,Single,4,2,28,1,0,30-12-2010,No
+1309,22,Female,Marketing,Manager,,7,4,2,3,No,Single,4,21,21,5,0,03-11-2008,No
+1697,42,Female,Human Resources,Sales Executive,23490,30,4,1,4,Yes,Married,0,48,31,2,0,25-02-2013,No
+1060,56,Male,Research & Development,Research Scientist,17070,18,3,3,3,No,Single,0,36,16,2,0,03-06-2009,No
+1884,52,Female,Sales,Sales Executive,5663,1,4,1,3,No,Single,0,18,23,3,0,23-03-2016,No
+1595,51,Male,Research & Development,Sales Executive,11892,19,3,2,3,No,Married,2,36,42,1,0,16-10-2021,No
+1767,38,Female,IT,Sales Executive,11214,22,4,2,3,No,Single,2,2,41,2,0,24-03-2015,No
+1649,53,Female,IT,Laboratory Technician,29461,24,3,2,3,No,Married,6,52,21,2,0,12-11-2007,No
+1650,38,Male,Sales,Manufacturing Director,28007,8,2,2,4,No,Married,6,35,33,2,0,14-08-2008,Yes
+1865,47,Male,IT,Manager,17767,39,2,4,3,No,Married,7,9,26,2,0,27-10-2018,No
+1668,56,Female,Human Resources,Sales Representative,23232,18,3,1,3,Yes,Married,1,51,16,0,0,10-03-2008,No
+1298,29,Female,Finance,Sales Executive,6756,11,3,4,3,No,Divorced,7,1,9,0,0,29-10-2014,No
+1689,50,Female,Research & Development,Sales Representative,7863,20,3,2,4,No,Single,6,46,28,1,1,09-05-2018,No
+1314,28,Male,Human Resources,Sales Representative,13455,34,3,1,3,No,Single,5,39,7,2,0,22-01-2009,No
+1310,45,Male,Finance,Healthcare Representative,27509,19,3,4,3,Yes,Single,2,18,2,2,0,05-04-2005,No
+1361,55,Female,IT,Research Director,24416,37,1,4,2,No,Married,2,9,19,3,0,10-05-2009,No
+1479,22,Male,IT,Healthcare Representative,18108,12,3,3,4,No,Divorced,2,38,43,3,0,19-08-2007,No
+1110,29,Female,Finance,Sales Executive,,34,3,1,3,Yes,Divorced,0,48,16,0,0,04-08-2022,Yes
+1989,51,Male,Human Resources,Research Director,17764,5,3,3,3,Yes,Married,4,26,3,2,0,27-04-2018,No
+1486,32,Male,Human Resources,Healthcare Representative,7967,31,2,2,4,No,Single,2,44,34,5,0,17-09-2011,No
+1363,55,Female,IT,Human Resources,25902,10,3,1,4,Yes,Married,6,36,4,0,0,04-05-2005,No
+1254,45,Female,Research & Development,Manufacturing Director,11673,10,3,4,3,No,Married,6,37,15,0,0,04-02-2005,No
+1259,42,Male,Human Resources,Sales Executive,8756,37,2,2,3,Yes,Single,3,52,29,3,1,22-02-2020,No
+1802,39,Female,IT,Research Scientist,14249,21,5,3,3,No,Single,4,25,28,2,0,25-12-2023,No
+1677,21,Male,IT,Manager,12407,11,5,1,3,No,Divorced,3,11,26,5,0,24-09-2014,No
+1494,30,Female,Marketing,Laboratory Technician,23684,11,2,3,4,No,Married,6,46,42,5,1,15-05-2021,No
+1670,58,Male,Sales,Sales Executive,11889,7,5,3,3,No,Divorced,2,21,7,2,0,17-11-2015,No
+1377,49,Male,Finance,Laboratory Technician,9143,5,5,4,3,No,Divorced,4,2,33,0,0,25-03-2009,Yes
+1526,56,Female,Sales,Sales Executive,18449,0,3,4,3,No,Married,3,9,9,5,1,12-02-2006,No
+1845,18,Female,Human Resources,Sales Representative,6509,26,4,2,4,Yes,Single,5,1,25,3,1,24-06-2017,No
+1137,19,Female,Human Resources,Laboratory Technician,20339,29,2,3,2,Yes,Single,1,41,30,0,0,03-01-2013,No
+1355,59,Male,Human Resources,Research Director,24899,14,2,1,4,No,Single,4,40,22,4,0,11-06-2018,No
+1365,39,Female,IT,Research Director,6297,19,3,4,4,No,Single,4,46,18,5,0,12-11-2016,No
+1942,56,Male,Marketing,Research Director,7594,20,4,4,3,No,Married,1,51,44,4,0,17-02-2018,No
+1749,24,Female,Marketing,Manufacturing Director,5317,20,4,3,4,No,Married,5,2,25,1,0,15-03-2006,No
+1948,57,Female,Marketing,Laboratory Technician,28177,15,3,4,3,No,Single,1,8,41,3,0,29-11-2009,No
+1829,19,Male,Sales,Healthcare Representative,14774,11,4,2,3,No,Single,0,26,38,1,0,25-02-2023,No
+1656,50,Male,Finance,Research Scientist,25257,35,4,4,4,No,Married,5,30,23,5,0,04-09-2012,No
+1199,58,Male,Research & Development,Laboratory Technician,28618,6,3,2,3,No,Married,7,25,43,3,0,16-04-2013,No
+1213,36,Female,Marketing,Sales Representative,19197,13,4,4,4,No,Married,2,14,9,3,0,30-04-2020,No
+1408,57,Male,Finance,Laboratory Technician,17667,21,3,2,3,No,Married,7,21,1,3,0,17-11-2011,No
+1332,31,Male,Research & Development,Research Director,12945,9,3,3,3,No,Single,6,25,42,1,0,25-11-2020,No
+1208,29,Male,Human Resources,Laboratory Technician,15736,11,3,2,2,Yes,Single,1,28,25,4,0,24-05-2022,No
+1613,34,Female,Sales,Healthcare Representative,11205,2,3,2,3,Yes,Single,5,2,37,4,0,24-12-2009,No
+1078,41,Female,Research & Development,Laboratory Technician,24596,23,3,1,3,Yes,Single,1,9,13,1,0,21-09-2012,No
+1029,36,Male,Marketing,Manufacturing Director,8516,11,3,1,2,Yes,Married,0,24,43,1,0,09-09-2023,No
+1535,24,Female,Sales,Healthcare Representative,,30,3,3,3,Yes,Divorced,1,59,38,3,0,07-02-2018,No
+1695,28,Male,Finance,Research Director,3797,23,3,3,3,No,Married,1,35,37,2,0,05-02-2006,No
+1557,54,Male,Human Resources,Research Director,9272,12,5,2,3,Yes,Single,7,52,14,4,0,23-10-2012,No
+1836,51,Male,Research & Development,Research Scientist,26566,28,1,3,4,Yes,Single,1,12,28,2,0,19-10-2019,Yes
+1596,42,Male,Human Resources,Human Resources,16951,34,3,3,4,Yes,Single,7,20,5,5,0,12-10-2023,No
+1165,52,Female,Human Resources,Sales Representative,4148,26,3,4,3,No,Single,0,32,5,1,1,16-09-2008,No
+1918,28,Female,Sales,Research Director,21070,3,1,3,4,No,Divorced,5,38,17,0,0,21-11-2017,No
+1495,35,Male,Finance,Manager,7226,32,1,3,3,Yes,Married,0,51,16,5,0,28-05-2014,No
+1824,44,Male,Finance,Healthcare Representative,16468,21,2,1,3,No,Divorced,2,16,2,5,0,24-01-2006,No
+1065,31,Female,Finance,Manufacturing Director,21333,10,4,3,3,No,Married,4,12,17,5,1,27-01-2024,No
+1141,27,Female,Human Resources,Research Director,2442,0,1,2,3,Yes,Married,3,38,9,0,0,24-06-2023,Yes
+1925,57,Male,Finance,Sales Executive,4821,0,3,2,3,Yes,Single,5,42,12,0,0,06-07-2017,Yes
+1827,55,Female,Finance,Healthcare Representative,20858,2,3,4,3,No,Single,2,24,43,1,0,24-08-2015,No
+1655,40,Male,Human Resources,Research Scientist,8159,33,1,2,3,No,Married,4,57,2,2,0,06-11-2005,No
+1331,33,Female,Marketing,Laboratory Technician,24562,27,3,2,3,No,Married,5,39,17,4,0,11-04-2016,No
+1664,43,Male,Finance,Laboratory Technician,17305,27,3,1,3,No,Single,7,33,44,4,0,06-03-2017,Yes
+1249,19,Female,Human Resources,Manufacturing Director,17993,7,2,1,4,No,Married,7,21,38,4,1,18-04-2023,No
+1907,25,Male,Marketing,Research Director,27574,1,3,4,3,No,Married,7,58,30,2,0,11-09-2006,No
+1708,37,Male,Human Resources,Sales Representative,17012,8,3,4,2,No,Single,4,24,10,2,0,16-10-2005,No
+1305,23,Male,Research & Development,Sales Representative,24789,14,2,1,3,Yes,Married,4,58,23,0,0,01-06-2009,No
+1734,26,Male,Research & Development,Research Director,20237,13,2,2,3,Yes,Married,2,50,18,1,0,22-08-2008,No
+1975,27,Male,IT,Research Director,17368,29,3,1,3,Yes,Married,0,58,22,4,0,08-09-2021,No
+1049,50,Male,IT,Healthcare Representative,27541,12,4,3,4,No,Single,1,9,32,0,0,25-08-2009,No
+1896,39,Male,Finance,Research Director,2588,10,2,4,2,No,Married,2,23,11,0,0,21-03-2013,No
+1002,45,Female,Marketing,Sales Executive,19564,25,1,3,3,No,Married,0,51,6,4,0,02-01-2016,No
+1544,52,Male,Sales,Healthcare Representative,8127,6,3,3,3,No,Married,2,33,41,0,0,26-11-2007,No
+1350,40,Male,Sales,Manager,8343,13,3,3,4,No,Single,7,28,43,3,0,12-06-2011,No
+1904,37,Male,Marketing,Research Scientist,7260,25,3,3,3,No,Divorced,7,29,27,2,0,12-12-2019,No
+1536,37,Male,Sales,Sales Executive,3553,13,3,3,3,Yes,Married,5,6,22,2,0,20-04-2009,No
+1344,56,Male,Finance,Manufacturing Director,9985,6,5,4,3,No,Single,1,36,18,3,0,30-08-2022,No
+1994,40,Male,Finance,Manager,5717,29,3,4,3,No,Single,1,18,27,4,0,13-01-2014,No
+1481,52,Female,Research & Development,Laboratory Technician,4607,35,3,1,1,No,Divorced,0,1,13,3,0,11-03-2020,No
+1575,33,Male,IT,Sales Representative,17096,16,3,3,3,No,Divorced,7,39,25,2,0,08-11-2022,No
+1033,41,Female,Sales,Laboratory Technician,6083,37,2,2,3,Yes,Single,6,55,29,5,0,27-11-2014,No
+1031,27,Female,Research & Development,Healthcare Representative,25425,28,1,2,4,No,Single,1,34,38,5,0,12-12-2015,Yes
+1231,53,Male,Research & Development,Human Resources,15839,25,4,2,4,No,Single,7,38,38,2,0,20-07-2014,No
+1963,27,Male,Human Resources,Laboratory Technician,9790,28,5,1,3,No,Married,1,34,16,0,0,17-12-2016,Yes
+1192,43,Male,IT,Sales Representative,15888,10,2,4,3,Yes,Married,3,59,36,1,0,06-09-2010,No
+1333,52,Female,Marketing,Human Resources,27064,3,3,4,3,No,Married,5,27,27,5,0,04-03-2005,No
+1003,36,Male,Marketing,Healthcare Representative,21124,23,3,2,3,Yes,Married,7,46,11,3,0,14-10-2005,No
+1204,37,Male,Research & Development,Laboratory Technician,16626,2,2,3,3,Yes,Married,3,12,7,1,0,06-01-2022,No
+1514,58,Male,Research & Development,Human Resources,16242,32,3,3,2,Yes,Married,4,30,9,0,1,08-09-2021,No
+1799,36,Male,Sales,Healthcare Representative,13762,25,3,4,3,Yes,Single,6,11,30,5,0,29-09-2023,No
+1306,30,Female,Research & Development,Sales Representative,13017,32,3,3,4,No,Single,4,25,8,3,0,11-03-2019,No
+1109,47,Male,Research & Development,Laboratory Technician,9986,24,2,2,4,No,Single,7,47,37,0,0,31-01-2011,Yes
+1430,21,Male,Research & Development,Human Resources,28922,34,3,1,3,No,Married,0,41,35,3,0,25-12-2022,No
+1077,27,Female,IT,Manager,2347,7,3,1,3,No,Divorced,0,7,16,4,0,07-08-2015,No
+1084,44,Female,Human Resources,Healthcare Representative,16548,26,4,2,4,Yes,Married,4,17,31,1,0,15-09-2005,No
+1286,24,Female,Sales,Sales Representative,10031,2,5,2,3,No,Married,5,12,2,5,0,26-09-2006,No
+1082,24,Male,Research & Development,Sales Representative,2000,9,3,1,3,No,Married,0,34,9,5,0,08-09-2010,No
+1991,41,Female,IT,Healthcare Representative,15240,32,4,1,3,No,Divorced,4,56,7,2,0,19-12-2011,No
+1789,18,Female,Research & Development,Manager,29627,29,3,3,3,No,Single,0,24,33,3,0,11-09-2021,No
+1894,49,Female,Finance,Healthcare Representative,17081,27,3,2,2,Yes,Single,4,54,30,3,0,04-06-2021,Yes
+1398,29,Male,Sales,Sales Executive,28207,22,2,4,3,No,Divorced,7,14,33,1,1,08-09-2009,No
+1323,56,Female,Finance,Laboratory Technician,13103,38,1,4,2,Yes,Divorced,4,17,38,4,0,16-10-2018,No
+1519,42,Male,Marketing,Manufacturing Director,16702,1,3,4,3,No,Single,4,12,19,1,1,02-03-2010,No
+1916,40,Male,Sales,Sales Executive,11102,1,3,1,3,No,Married,4,34,34,0,0,16-03-2006,No
+1922,36,Male,Human Resources,Healthcare Representative,20365,18,3,3,3,No,Married,3,58,15,4,0,15-01-2018,No
+1005,54,Female,Human Resources,Human Resources,28613,9,3,3,3,No,Married,2,10,22,3,0,07-11-2021,No
+1731,35,Female,Marketing,Sales Representative,5467,13,1,1,4,No,Single,7,28,11,2,0,12-09-2022,No
+1465,58,Male,IT,Sales Executive,17541,20,2,2,3,No,Single,7,23,26,5,0,16-01-2006,No
+1097,46,Female,Research & Development,Research Scientist,10950,36,4,3,3,No,Single,4,44,44,3,1,02-02-2012,No
+1266,36,Male,IT,Manufacturing Director,17217,27,3,3,3,Yes,Single,1,55,5,4,0,07-07-2009,No
+1357,55,Female,Marketing,Laboratory Technician,22878,0,3,1,3,No,Single,4,46,34,2,0,25-08-2022,No
+1868,36,Male,Research & Development,Human Resources,27891,29,2,2,3,No,Married,6,37,42,1,0,04-11-2009,No
+1798,31,Female,Sales,Manufacturing Director,17751,19,3,3,3,No,Single,7,52,43,1,1,16-02-2012,No
+1380,18,Male,IT,Human Resources,,11,3,1,3,No,Single,1,47,27,0,0,14-03-2005,No
+1631,31,Male,Finance,Laboratory Technician,17642,2,3,1,3,Yes,Married,4,19,42,1,0,06-04-2009,No
+1381,57,Female,IT,Research Scientist,28562,7,4,2,3,No,Single,5,30,20,2,0,27-10-2012,No
+1490,57,Female,Sales,Research Scientist,15267,35,5,1,3,No,Divorced,2,44,8,0,0,08-12-2007,No
+1118,28,Male,Sales,Research Scientist,26441,20,3,,2,No,Single,4,54,19,2,0,26-03-2014,No
+1900,18,Male,Finance,Manufacturing Director,28041,1,4,3,4,No,Single,7,14,9,5,0,19-07-2011,No
+1250,25,Male,Human Resources,Manufacturing Director,6178,27,2,3,3,No,Married,0,49,21,0,0,06-06-2014,No
+1523,52,Male,Research & Development,Human Resources,27735,27,4,3,3,Yes,Single,0,6,5,0,0,01-11-2021,Yes
+1009,21,Male,IT,Research Scientist,9761,3,3,1,3,No,Married,6,41,0,3,0,24-03-2019,No
+1196,32,Female,Research & Development,Healthcare Representative,28228,24,3,4,3,No,Single,2,39,8,4,0,11-02-2015,No
+1603,23,Female,Finance,Sales Representative,15788,12,3,1,4,Yes,Married,3,17,16,3,0,05-12-2023,No
+1081,36,Male,IT,Laboratory Technician,16201,15,4,1,3,Yes,Married,1,11,4,5,0,28-06-2023,No
+1783,23,Female,IT,Sales Representative,29475,27,2,2,4,Yes,Single,3,42,38,3,0,16-09-2013,No
+1587,22,Female,IT,Laboratory Technician,29676,19,3,4,3,No,Divorced,0,44,3,0,1,29-07-2015,No
+1797,37,Male,Sales,Research Scientist,19446,27,3,4,4,Yes,Married,7,19,35,4,0,07-11-2007,Yes
+1239,44,Male,Sales,Laboratory Technician,27260,10,3,3,3,No,Married,5,43,38,4,0,27-10-2017,No
+1290,51,Male,Human Resources,Sales Executive,25197,16,2,3,3,No,Single,5,58,44,4,0,16-01-2013,No
+1211,48,Female,Research & Development,Sales Representative,6036,27,4,2,3,No,Married,0,25,32,5,0,24-04-2008,Yes
+1717,38,Female,Research & Development,Human Resources,22938,27,2,1,4,No,Married,7,15,27,3,0,03-11-2008,No
+1359,49,Male,Finance,Human Resources,11558,20,2,4,3,No,Married,3,41,1,2,0,30-06-2016,No
+1449,30,Male,Human Resources,Human Resources,6702,5,3,1,3,No,Married,2,30,2,3,0,07-11-2006,No
+1227,42,Male,Human Resources,Manager,23641,26,2,2,1,No,Single,5,5,21,1,0,23-02-2013,No
+1950,21,Female,Human Resources,Laboratory Technician,13212,27,4,2,3,No,Married,3,45,12,5,0,18-04-2012,No
+1946,58,Female,Sales,Manufacturing Director,9315,18,3,3,2,No,Divorced,6,50,35,3,1,23-03-2005,No
+1796,58,Male,IT,Healthcare Representative,26317,3,3,3,3,No,Single,6,57,0,2,0,19-07-2013,No
+1501,45,Male,Finance,Healthcare Representative,8308,38,3,1,3,No,Married,3,43,10,5,0,12-11-2013,No
+1464,18,Female,Human Resources,Healthcare Representative,7538,5,3,1,2,No,Divorced,4,35,35,4,0,27-08-2015,No
+1362,27,Female,Sales,Healthcare Representative,18319,30,3,4,3,No,Married,7,23,28,1,0,02-02-2021,No
+1468,25,Female,Finance,Research Director,17462,20,3,4,3,No,Married,7,57,34,0,0,03-06-2015,No
+1935,57,Female,Marketing,Manager,9937,12,3,2,3,No,Single,4,19,27,3,0,12-11-2011,No
+1428,19,Female,IT,Sales Representative,2832,26,2,2,4,No,Married,1,23,5,4,0,07-01-2011,No
+1007,47,Female,Human Resources,Manager,25216,29,4,2,3,No,Single,0,36,1,1,1,25-07-2023,Yes
+1155,45,Male,Marketing,Research Scientist,26051,24,2,1,1,Yes,Married,1,16,30,4,0,20-12-2014,No
+1541,20,Female,Finance,Manager,6529,38,4,3,3,Yes,Single,3,7,2,2,0,12-02-2011,No
+1440,58,Male,Marketing,Laboratory Technician,16472,33,2,2,3,No,Married,7,28,6,0,0,17-01-2015,No
+1482,28,Female,IT,Research Director,10450,37,3,1,3,No,Married,0,43,40,2,0,22-05-2021,No
+1422,50,Female,Finance,Sales Representative,4060,6,3,2,3,No,Single,1,28,34,3,0,26-09-2020,No
+1778,29,Female,Marketing,Sales Executive,21798,5,3,3,3,No,Single,4,32,43,0,0,28-08-2013,No
+1949,29,Male,Research & Development,Manufacturing Director,16160,22,1,3,3,No,Divorced,2,18,16,3,0,13-01-2006,No
+1334,37,Female,Sales,Human Resources,19006,2,3,4,3,No,Single,4,30,19,5,0,05-09-2005,No
+1576,56,Male,Finance,Sales Executive,18194,1,3,2,4,No,Divorced,0,26,43,2,0,05-07-2022,No
+1934,36,Male,Research & Development,Manufacturing Director,25460,15,3,1,3,No,Married,0,25,37,3,0,06-09-2019,No
+1567,28,Female,Sales,Sales Representative,11839,3,3,3,3,No,Married,4,15,7,1,0,24-06-2006,No
+1594,31,Female,Research & Development,Manager,25807,38,2,2,3,No,Married,0,35,32,0,0,19-05-2018,No
+1530,43,Female,Human Resources,Sales Executive,18556,2,,3,3,No,Single,4,44,7,0,0,20-11-2011,No
+1581,53,Female,IT,Human Resources,25404,14,3,2,3,No,Married,5,53,18,1,0,31-12-2020,No
+1707,42,Male,IT,Healthcare Representative,10983,13,2,1,4,No,Married,1,36,32,0,0,24-10-2007,No
+1448,39,Female,Finance,Healthcare Representative,13995,7,4,4,3,No,Married,1,40,17,1,0,14-10-2007,No
+1453,19,Male,Human Resources,Sales Representative,23971,27,3,4,3,No,Married,5,59,44,1,0,16-08-2010,No
+1228,40,Male,IT,Manufacturing Director,4415,0,3,,3,No,Single,7,37,2,1,0,02-07-2010,No
+1352,30,Female,Sales,Healthcare Representative,5403,5,3,1,3,No,Divorced,5,3,5,0,0,01-04-2020,No
+1728,38,Female,Human Resources,Research Scientist,13616,5,3,4,4,No,Married,3,2,1,4,0,16-01-2014,No
+1212,51,Female,Human Resources,Manufacturing Director,14938,23,5,4,4,No,Married,6,58,15,2,0,27-01-2008,No
+1079,46,Male,Human Resources,Sales Representative,16272,25,2,2,3,No,Divorced,6,16,1,0,0,01-04-2021,No
+1148,52,Female,Marketing,Research Director,12364,3,2,2,4,No,Married,6,27,8,4,0,14-11-2016,No
+1302,18,Female,Finance,Research Scientist,6965,6,3,3,3,No,Married,1,36,17,5,0,01-08-2011,No
+1628,39,Female,Marketing,Sales Representative,14435,17,4,3,2,Yes,Single,7,35,34,2,0,04-11-2021,Yes
+1777,22,Male,Marketing,Sales Representative,5032,17,4,2,3,No,Married,3,46,10,0,0,23-03-2008,No
+1506,40,Female,Marketing,Laboratory Technician,5033,37,3,1,3,No,Divorced,4,13,40,4,0,28-12-2019,No
+1342,44,Male,Sales,Healthcare Representative,17874,26,3,2,4,No,Married,5,3,16,1,0,16-06-2011,No
+1485,27,Female,Sales,Manufacturing Director,6899,36,2,4,4,No,Married,7,11,1,3,0,05-08-2014,No
+1711,39,Female,Marketing,Research Director,28307,14,3,4,3,No,Married,6,11,13,0,0,08-01-2008,Yes
+1133,41,Male,Sales,Healthcare Representative,3155,16,3,4,3,No,Single,1,53,16,1,0,22-03-2022,No
+1703,25,Female,Marketing,Research Director,14076,4,3,3,3,Yes,Married,7,9,22,4,0,07-01-2013,No
+1311,46,Male,Human Resources,Research Director,27954,13,2,4,3,No,Single,7,13,41,4,0,05-09-2005,No
+1722,53,Female,IT,Human Resources,21154,7,3,1,2,No,Single,5,47,6,3,0,22-09-2023,No
+1629,33,Female,IT,Manufacturing Director,2792,11,4,2,3,No,Married,1,56,7,5,0,04-01-2007,No
+1000,21,Female,IT,Laboratory Technician,7540,24,3,2,3,No,Married,7,55,32,2,0,30-06-2008,No
+1316,48,Female,Finance,Human Resources,17045,31,3,4,2,No,Married,6,3,13,4,0,26-02-2015,No
+1706,18,Female,Sales,Healthcare Representative,13526,0,2,2,4,Yes,Single,5,44,30,4,1,14-01-2013,No
+1547,42,Female,Marketing,Research Director,3368,28,3,2,3,No,Single,5,45,27,3,0,27-11-2008,No
+1872,22,Male,Marketing,Sales Executive,22658,39,3,4,2,No,Single,2,56,40,0,0,28-02-2014,No
+1532,24,Male,Sales,Sales Representative,16155,19,3,3,3,No,Single,4,7,9,5,0,07-06-2021,No
+1477,18,Male,Finance,Manufacturing Director,21787,14,2,1,3,No,Single,5,47,35,3,0,08-03-2019,No
+1404,38,Female,Human Resources,Laboratory Technician,2693,32,3,4,3,Yes,Married,6,30,33,1,0,18-04-2021,No
+1172,50,Female,Human Resources,Healthcare Representative,26277,37,3,1,4,No,Married,7,29,24,0,0,27-04-2008,No
+1125,41,Male,Marketing,Healthcare Representative,22908,9,3,2,2,No,Divorced,4,52,21,0,0,31-05-2009,No
+1394,48,Female,Human Resources,Healthcare Representative,17206,23,4,1,3,No,Married,6,28,12,1,0,16-11-2009,Yes
+1420,56,Male,Finance,Sales Representative,24431,25,2,2,3,No,Single,5,37,0,3,0,22-10-2009,No
+1552,52,Male,Marketing,Sales Executive,20369,7,3,2,3,No,Single,6,30,30,2,1,29-12-2019,Yes
+1903,55,Male,Sales,Sales Representative,23747,22,3,3,3,No,Married,0,30,11,5,0,29-05-2023,No
+1090,36,Female,Human Resources,Sales Representative,26843,8,4,3,3,Yes,Married,6,32,0,0,0,17-09-2015,No
+1939,39,Female,Finance,Manufacturing Director,7132,38,3,3,4,No,Married,2,32,10,3,1,06-07-2019,No
+1181,24,Male,Research & Development,Manufacturing Director,23494,34,2,1,3,No,Single,2,31,29,4,0,06-08-2015,No
+1274,35,Male,Research & Development,Sales Executive,19224,22,4,1,3,Yes,Married,0,44,36,4,0,24-11-2014,No
+1895,43,Male,Marketing,Manufacturing Director,24353,30,3,4,3,Yes,Married,5,43,23,1,1,27-11-2009,No
+1069,37,Male,Sales,Sales Executive,28826,39,3,3,3,Yes,Married,0,44,20,5,0,18-07-2021,No
+1291,29,Male,Human Resources,Human Resources,26685,25,3,4,3,No,Single,4,23,32,2,0,02-02-2018,No
+1131,41,Female,Human Resources,Human Resources,13089,17,5,3,3,No,Married,1,22,27,3,0,14-08-2011,No
+1300,33,Female,Finance,Laboratory Technician,3877,13,1,1,3,Yes,Married,4,18,5,0,0,16-06-2017,No
+1424,35,Male,Finance,Laboratory Technician,10419,38,2,2,4,Yes,Married,6,23,31,0,0,12-12-2018,No
+1326,27,Female,Sales,Research Director,17833,2,3,1,3,No,Divorced,2,21,44,2,0,25-06-2020,No
+1144,59,Female,IT,Research Scientist,19929,2,2,4,3,No,Married,7,56,30,2,0,26-04-2007,No
+1423,42,Male,Human Resources,Healthcare Representative,8923,28,4,1,1,No,Married,7,8,17,2,0,31-10-2019,No
+1580,21,Male,Marketing,Research Scientist,17092,18,3,2,3,No,Single,7,48,42,3,0,22-08-2010,No
+1135,30,Male,Sales,Human Resources,4798,7,2,1,3,Yes,Married,3,27,26,4,0,10-04-2013,No
+1450,58,Male,Human Resources,Research Director,9122,31,3,4,1,No,Single,3,27,44,5,0,18-06-2011,No
+1164,35,Male,Sales,Sales Representative,,9,2,4,3,No,Divorced,2,19,38,5,0,19-06-2018,No
+1028,40,Female,Research & Development,Sales Representative,21658,21,4,3,3,No,Married,1,34,9,2,0,23-08-2018,No
+1773,48,Female,Sales,Human Resources,2678,21,4,1,3,No,Divorced,7,3,39,4,0,09-09-2007,No
+1193,33,Male,Research & Development,Sales Executive,4484,3,3,2,3,No,Married,0,39,20,1,0,30-12-2005,No
+1388,55,Male,Research & Development,Manufacturing Director,15888,8,4,2,3,No,Single,6,7,31,5,0,27-10-2010,No
+1852,58,Male,Sales,Sales Executive,9149,27,3,4,2,No,Married,4,15,24,4,0,30-07-2010,No
+1169,18,Male,Finance,Sales Representative,2109,30,3,3,3,No,Single,1,51,1,4,0,20-12-2010,No
+1705,41,Male,Finance,Laboratory Technician,24821,1,4,4,3,No,Married,6,8,15,2,0,10-10-2005,No
+1140,59,Female,Human Resources,Sales Representative,12562,12,3,3,3,Yes,Single,0,21,29,3,0,30-06-2019,No
+1173,48,Female,Human Resources,Manufacturing Director,11362,8,3,3,2,No,Married,7,9,11,1,0,10-01-2019,No
+1006,21,Male,Finance,Laboratory Technician,15926,11,3,4,3,No,Married,3,52,22,1,0,31-03-2009,No
+1745,33,Male,Marketing,Laboratory Technician,2567,34,3,3,2,Yes,Married,1,1,31,3,0,21-06-2007,No
+1478,45,Male,Human Resources,Research Director,4612,28,3,2,3,Yes,Single,6,47,29,1,0,05-06-2017,No
+1073,23,Female,IT,Human Resources,23881,24,3,3,3,Yes,Married,3,7,40,5,0,09-12-2014,No
+1910,50,Female,Research & Development,Human Resources,7500,25,3,4,4,No,Divorced,4,43,2,3,0,16-10-2011,No
+1813,29,Male,Human Resources,Manager,29101,20,4,4,3,Yes,Single,1,25,22,3,0,15-12-2017,No
+1238,30,Male,Marketing,Sales Representative,27589,39,4,3,3,No,Married,2,52,36,5,0,12-07-2023,No
+1145,53,Female,Finance,Laboratory Technician,23028,32,4,1,4,No,Married,1,48,29,2,1,17-09-2021,No
+1792,48,Female,Research & Development,Human Resources,12974,34,2,1,3,No,Single,5,34,15,3,0,07-06-2022,No
+1234,38,Male,Finance,Laboratory Technician,12539,30,2,2,3,No,Married,6,23,6,4,0,02-04-2023,No
+1220,23,Male,IT,Research Scientist,10474,11,3,1,2,No,Single,4,15,30,3,0,25-10-2006,Yes
+1923,24,Male,Human Resources,Sales Representative,,31,2,1,3,No,Married,5,23,1,2,0,15-02-2013,Yes
+1500,22,Male,Sales,Sales Representative,28486,4,3,4,3,No,Married,4,31,10,1,0,08-01-2016,No
+1132,21,Male,IT,Sales Representative,15342,36,3,4,3,No,Single,0,40,12,2,0,28-04-2011,No
+1990,32,Male,IT,Manager,3392,22,3,2,2,Yes,Married,5,49,6,5,0,21-03-2021,Yes
+1774,53,Male,Human Resources,Laboratory Technician,15791,37,2,1,3,No,Married,2,16,15,3,0,19-05-2018,No
+1185,36,Male,Marketing,Manager,20271,34,2,3,4,No,Single,2,52,5,5,0,30-12-2017,No
+1041,49,Female,Research & Development,Manager,6569,15,3,1,3,Yes,Single,1,37,13,5,0,04-04-2013,Yes
+1696,48,Male,Research & Development,Sales Executive,4111,35,2,2,3,No,Single,1,46,43,2,0,24-11-2015,No
+1108,37,Female,Marketing,Healthcare Representative,11121,24,2,2,3,No,Single,6,14,12,3,0,25-09-2012,Yes
+1588,53,Male,Finance,Manager,24627,9,2,3,3,No,Married,3,35,9,3,0,14-11-2023,Yes
+1056,40,Male,IT,Research Director,28526,0,3,4,3,Yes,Married,2,57,41,3,0,02-10-2011,No
+1405,39,Female,Human Resources,Human Resources,12860,36,3,2,3,No,Single,2,13,20,5,0,22-10-2017,No
+1442,23,Male,Human Resources,Sales Representative,27833,21,2,1,3,No,Married,7,18,39,5,1,20-02-2012,No
+1757,34,Female,Finance,Research Scientist,16813,18,3,2,3,No,Single,3,11,15,1,0,11-06-2016,Yes
+1997,33,Female,Marketing,Research Director,29418,15,3,2,3,No,Married,4,58,43,2,0,23-03-2015,No
+1024,50,Male,Human Resources,Healthcare Representative,26419,19,3,4,3,No,Single,0,46,3,0,0,30-09-2019,No
+1467,43,Male,Research & Development,Human Resources,11354,3,2,1,3,No,Single,4,29,40,1,0,29-10-2020,No
+1539,18,Male,IT,Research Director,29748,5,4,3,1,No,Single,2,5,39,0,1,22-07-2008,No
+1531,24,Female,Sales,Research Scientist,28454,9,3,2,4,No,Single,7,25,32,3,0,15-08-2007,No
+1618,20,Male,Human Resources,Manager,27298,12,3,2,3,Yes,Married,0,55,41,1,1,06-07-2008,Yes
+1694,21,Female,Human Resources,Sales Representative,18446,5,3,1,3,No,Single,5,14,13,2,0,30-11-2007,No
+1926,40,Male,Finance,Manufacturing Director,22810,15,2,3,3,No,Single,2,29,8,0,0,09-10-2016,No
+1338,26,Male,Marketing,Sales Representative,12901,32,4,3,4,Yes,Single,1,15,32,4,0,19-01-2013,No
+1051,26,Male,Research & Development,Manufacturing Director,6227,5,3,3,3,No,Single,3,50,23,3,0,21-09-2018,No
+1507,28,Male,IT,Manager,4261,19,2,2,3,Yes,Married,6,49,35,0,0,31-10-2008,No
+1516,55,Female,Research & Development,Manufacturing Director,16718,10,3,2,3,No,Married,5,10,12,5,0,18-02-2005,No
+1920,54,Female,Marketing,Human Resources,6101,10,3,1,3,No,Married,0,25,17,1,0,06-12-2006,No
+1781,44,Male,Research & Development,Manager,6103,5,,1,4,No,Single,5,47,28,3,0,17-06-2011,No
+1264,59,Female,Finance,Manager,25332,21,2,3,3,No,Married,0,23,1,4,0,15-09-2015,No
+1817,22,Male,IT,Laboratory Technician,27840,20,4,3,3,Yes,Married,7,27,31,1,0,30-10-2014,No
+1710,46,Female,Human Resources,Laboratory Technician,9662,11,3,1,3,Yes,Single,5,36,7,3,0,31-01-2019,No
+1682,58,Male,Research & Development,Sales Representative,12660,29,3,2,3,No,Married,1,24,38,4,0,02-04-2010,No
+1832,37,Male,IT,Manufacturing Director,,17,2,2,3,No,Single,5,42,36,2,0,16-04-2017,No
+1518,37,Male,IT,Sales Representative,17878,7,2,4,3,Yes,Single,0,13,27,4,0,19-01-2006,No
+1447,58,Female,Finance,Research Scientist,13489,27,2,3,3,No,Single,7,45,30,2,0,21-03-2014,No
+1018,53,Male,Finance,Research Scientist,23857,30,3,1,3,No,Single,1,31,29,0,0,19-09-2005,No
+1715,51,Male,Research & Development,Healthcare Representative,14087,19,2,3,3,No,Single,0,57,29,3,0,08-09-2022,Yes
+1483,51,Male,Research & Development,Sales Executive,25643,22,2,1,3,No,Married,7,39,22,2,0,04-07-2006,No
+1568,44,Male,IT,Laboratory Technician,10799,6,4,2,3,No,Divorced,4,29,8,0,0,01-05-2018,Yes
+1433,23,Female,Human Resources,Research Scientist,16088,14,1,2,3,No,Single,6,12,44,1,0,02-01-2022,No
+1367,31,Female,Research & Development,Research Scientist,,6,3,3,3,Yes,Married,0,52,44,1,0,28-07-2021,No
+1083,52,Male,Research & Development,Research Director,14235,36,3,1,2,Yes,Single,3,1,6,5,1,18-04-2011,No
+1061,49,Male,Research & Development,Sales Executive,19364,31,3,4,3,No,Single,4,38,15,3,0,29-03-2012,No
+1638,51,Male,Sales,Manager,5038,31,3,4,2,No,Married,6,44,5,0,0,11-08-2020,No
+1272,24,Female,Finance,Human Resources,8763,22,3,4,4,No,Single,2,39,4,5,0,19-04-2018,No
+1285,57,Male,Human Resources,Sales Representative,18096,39,4,2,2,No,Divorced,2,4,10,5,0,29-09-2018,Yes
+1360,53,Female,Marketing,Sales Executive,20319,24,3,3,3,No,Married,6,12,20,3,0,20-09-2008,No
+1354,58,Male,Marketing,Healthcare Representative,23951,29,3,2,4,No,Married,1,14,2,1,0,03-12-2020,No
+1456,24,Female,IT,Manager,6471,11,5,1,3,No,Married,0,7,35,2,0,03-01-2009,No
+1278,20,Female,Marketing,Sales Representative,12576,1,4,4,3,No,Married,2,11,42,4,0,08-03-2006,No
+1012,48,Male,Sales,Sales Representative,18768,26,5,4,3,Yes,Single,3,18,36,2,0,25-03-2013,No
+1182,38,Male,IT,Sales Executive,19843,6,3,4,1,No,Married,5,35,1,2,0,10-11-2021,No
+1368,18,Male,Human Resources,Human Resources,20625,1,3,4,4,No,Divorced,4,27,10,3,0,05-01-2015,No
+1881,53,Male,Research & Development,Human Resources,29625,10,3,4,3,No,Single,6,9,25,5,0,27-02-2011,No
+1615,44,Male,Human Resources,Manufacturing Director,22468,1,3,3,3,Yes,Married,5,47,41,0,0,12-10-2021,No
+1223,26,Female,IT,Healthcare Representative,24939,10,3,2,2,Yes,Single,2,44,16,4,0,19-12-2014,No
+1572,29,Male,IT,Healthcare Representative,8685,1,3,1,3,No,Single,1,14,27,2,0,23-09-2011,No
+1970,30,Female,Human Resources,Research Director,22873,7,4,1,3,No,Married,5,58,43,4,0,10-10-2019,No
+1653,51,Male,Finance,Research Scientist,15025,16,3,1,3,No,Single,5,43,23,5,0,07-04-2018,No
+1545,20,Male,Finance,Sales Representative,26847,25,3,1,3,No,Single,7,41,41,4,0,15-05-2023,No
+1582,22,Female,Research & Development,Research Scientist,21868,24,3,4,3,No,Single,7,14,4,5,0,18-04-2010,No
+1633,33,Female,IT,Research Scientist,9910,29,3,1,2,No,Married,7,51,39,0,0,07-09-2011,No
+1176,48,Female,Finance,Laboratory Technician,7604,29,3,1,3,No,Single,4,35,1,5,0,17-10-2014,No
+1665,47,Female,Human Resources,Research Director,14958,1,2,3,3,No,Married,0,6,17,4,0,01-12-2012,Yes
+1673,21,Female,Sales,Research Director,20195,20,3,1,3,No,Single,6,39,18,1,0,08-09-2009,No
+1585,56,Female,Research & Development,Manager,22715,23,4,2,4,No,Single,3,20,31,0,0,19-02-2008,No
+1873,23,Female,Human Resources,Manager,11004,13,2,2,3,No,Single,3,13,12,1,0,17-06-2011,Yes
+1393,43,Male,Research & Development,Sales Executive,24950,22,3,2,3,Yes,Married,4,9,25,2,0,27-04-2005,No
+1163,35,Male,Research & Development,Research Scientist,25413,4,3,4,3,No,Married,4,22,16,0,0,27-02-2018,No
+1248,51,Female,Sales,Human Resources,27217,2,3,3,2,No,Married,7,41,6,4,0,13-01-2008,No
+1634,25,Female,Marketing,Sales Executive,23463,34,3,3,2,No,Single,0,33,36,4,0,04-02-2005,No
+1885,48,Male,Human Resources,Research Scientist,24816,1,4,3,2,No,Single,2,5,31,4,0,18-02-2010,No
+1669,23,Male,Research & Development,Manufacturing Director,21147,14,3,2,4,No,Married,1,24,29,5,0,14-01-2007,No
+1375,21,Female,Finance,Manager,20799,34,3,2,3,Yes,Single,3,16,27,5,0,13-08-2014,No
+1412,29,Female,Research & Development,Manufacturing Director,16216,3,4,4,3,No,Single,5,35,43,2,0,30-01-2005,No
+1074,46,Female,Finance,Laboratory Technician,6012,36,3,2,4,No,Married,0,15,14,1,0,15-05-2013,No
+1113,37,Female,Marketing,Human Resources,2701,24,4,4,4,No,Married,4,40,28,2,0,18-02-2009,No
+1598,44,Female,Research & Development,Human Resources,23089,5,3,3,3,Yes,Single,0,18,22,1,0,09-08-2010,No
+1961,35,Male,Marketing,Healthcare Representative,19180,17,3,4,3,Yes,Single,0,32,43,1,0,15-12-2016,No
+1390,49,Male,Research & Development,Research Scientist,7015,30,2,2,3,Yes,Single,1,35,9,2,0,14-12-2007,No
+1104,51,Female,IT,Sales Executive,5054,32,4,1,4,No,Single,7,16,0,0,0,29-05-2009,No
+1114,39,Male,Human Resources,Laboratory Technician,8672,7,3,3,2,No,Married,3,52,9,1,0,22-07-2006,No
+1417,23,Male,Marketing,Research Scientist,6770,4,3,1,4,Yes,Married,5,3,11,4,0,24-07-2020,No
+1525,31,Male,Research & Development,Healthcare Representative,4814,2,4,4,4,No,Single,6,16,31,4,0,04-06-2015,No
+1457,44,Male,Sales,Sales Executive,13016,25,4,3,3,No,Married,7,8,35,3,0,02-12-2017,No
+1409,18,Male,Human Resources,Laboratory Technician,21867,37,4,1,3,Yes,Single,2,29,1,1,0,09-04-2007,No
+1092,53,Male,IT,Manufacturing Director,3305,7,4,3,3,No,Married,5,51,21,1,0,15-10-2019,No
+1930,40,Female,IT,Sales Executive,27954,3,3,2,4,Yes,Single,4,9,9,3,0,09-12-2005,No
+1089,52,Male,Human Resources,Human Resources,16771,29,3,2,3,No,Single,7,21,13,3,0,16-09-2016,No
+1336,58,Female,Finance,Sales Representative,22694,21,3,2,3,No,Married,7,18,40,2,0,11-09-2007,No
+1988,28,Female,Human Resources,Human Resources,26276,14,3,3,4,Yes,Married,7,3,30,2,0,03-09-2012,No
+1921,42,Male,Finance,Research Director,24323,18,2,1,1,No,Single,7,15,39,2,0,12-06-2014,No
+1933,45,Male,IT,Research Director,10972,24,3,2,3,No,Single,3,30,9,2,0,15-04-2013,No
+1605,40,Female,Sales,Healthcare Representative,3716,10,2,1,3,Yes,Divorced,1,8,11,4,0,21-05-2023,No
+1593,59,Male,Finance,Sales Representative,19549,30,2,1,1,No,Married,5,29,4,0,0,23-12-2018,No
+1611,37,Male,IT,Laboratory Technician,8853,1,4,3,3,No,Married,0,33,20,5,0,26-01-2016,No
+1094,55,Male,Marketing,Human Resources,14440,12,1,1,4,No,Married,1,54,4,5,0,01-10-2017,No
+1011,58,Female,Finance,Research Director,3493,30,3,2,3,No,Divorced,5,17,31,3,0,20-04-2007,No
+1396,19,Male,Human Resources,Laboratory Technician,28424,22,3,1,3,No,Single,3,32,12,0,0,29-05-2014,No
+1533,29,Female,Marketing,Sales Representative,14467,7,3,3,3,Yes,Single,7,48,21,1,0,04-10-2015,No
+1043,32,Female,Finance,Sales Executive,17772,29,2,2,3,No,Single,2,22,44,3,0,30-11-2022,No
+1042,47,Female,Research & Development,Sales Representative,13154,14,4,3,3,No,Single,4,15,11,5,0,09-11-2012,No
+1329,41,Male,Marketing,Research Director,15765,24,3,,3,Yes,Single,3,5,22,0,0,11-11-2020,Yes
+1167,25,Female,Research & Development,Research Scientist,7449,31,2,4,3,No,Single,4,1,9,4,0,01-08-2018,No
+1497,33,Male,Human Resources,Manufacturing Director,15916,35,3,4,3,No,Married,3,46,28,5,0,18-10-2009,No
+1876,40,Female,IT,Manufacturing Director,27599,17,3,4,3,Yes,Married,3,35,12,4,0,24-08-2010,Yes
+1597,50,Female,Finance,Sales Executive,21025,19,3,4,3,No,Married,0,9,29,0,0,30-01-2019,No
+1756,48,Female,Finance,Manager,11252,21,1,,3,No,Single,3,36,6,3,0,06-08-2007,No
+1100,52,Male,Human Resources,Sales Executive,17403,8,3,1,3,No,Single,7,20,21,5,1,10-11-2017,No
+1426,54,Male,Human Resources,Laboratory Technician,25163,39,3,2,4,Yes,Divorced,6,6,19,2,0,29-12-2011,No
+1178,55,Male,Research & Development,Healthcare Representative,4440,31,3,1,3,No,Divorced,1,57,33,5,0,13-07-2013,No
+1444,39,Male,Marketing,Sales Representative,9047,1,2,3,4,Yes,Single,2,50,3,0,0,03-01-2021,No
+1416,58,Male,Finance,Healthcare Representative,11866,8,3,2,2,No,Single,6,36,11,4,0,05-07-2019,No
+1870,37,Male,Sales,Research Scientist,24039,6,3,3,3,No,Single,5,28,8,0,0,18-10-2017,No
+1882,36,Male,Finance,Healthcare Representative,25334,30,2,2,3,No,Single,5,9,8,4,0,13-02-2006,No
+1680,48,Female,IT,Laboratory Technician,7324,7,3,1,4,No,Divorced,3,2,8,2,0,01-02-2014,No
+1177,24,Male,Research & Development,Sales Representative,14630,21,3,3,1,No,Divorced,3,29,23,4,0,14-08-2021,No
+1395,54,Female,IT,Healthcare Representative,2900,3,3,2,3,No,Married,1,22,11,2,0,06-05-2008,No
+1911,25,Female,Marketing,Healthcare Representative,11418,31,2,,2,No,Single,0,22,6,2,0,30-05-2005,No
+1793,52,Male,Finance,Laboratory Technician,29286,2,3,1,2,No,Single,4,15,25,3,1,26-01-2021,No
+1960,24,Female,Marketing,Manufacturing Director,6882,11,3,1,1,No,Single,0,46,42,2,0,24-08-2015,No
+1684,25,Male,Marketing,Healthcare Representative,17229,14,4,3,3,Yes,Single,2,21,26,5,0,23-11-2005,No
+1383,28,Male,Marketing,Manager,12676,1,3,1,3,No,Single,6,20,13,1,0,02-04-2007,No
+1956,34,Male,Finance,Research Scientist,8102,6,2,4,3,No,Single,0,43,28,0,1,23-04-2018,No
+1751,24,Male,IT,Research Scientist,8070,16,,3,3,No,Single,4,18,9,2,0,04-04-2006,No
+1257,22,Female,Research & Development,Sales Executive,10079,27,3,1,3,Yes,Divorced,4,25,12,5,0,16-08-2006,No
+1538,40,Male,Finance,Research Director,24859,13,3,3,3,No,Single,6,37,13,2,0,16-08-2012,No
+1335,51,Female,Research & Development,Manufacturing Director,3963,7,3,2,3,No,Divorced,7,41,5,5,1,08-12-2021,No
+1015,51,Male,Human Resources,Research Scientist,28237,4,4,1,3,Yes,Divorced,6,15,24,1,0,30-05-2017,No
+1324,58,Female,Human Resources,Human Resources,27549,37,3,2,3,No,Married,1,55,0,3,0,17-10-2010,No
+1758,23,Male,Sales,Healthcare Representative,17037,11,5,4,3,No,Single,3,21,5,1,1,05-02-2006,No
+1222,47,Male,IT,Research Director,27793,27,4,2,2,No,Married,5,11,0,1,0,14-02-2019,No
+1179,39,Male,Research & Development,Healthcare Representative,13266,36,2,4,3,No,Single,0,38,19,0,0,18-04-2016,No
+1983,45,Male,IT,Manufacturing Director,25012,0,2,4,3,No,Divorced,7,11,42,2,0,07-07-2005,No
+1022,25,Male,Human Resources,Healthcare Representative,21112,12,2,4,4,Yes,Single,4,17,38,1,0,27-12-2015,No
+1356,24,Female,Sales,Human Resources,21451,27,4,3,3,No,Married,5,49,25,2,0,05-01-2009,No
+1666,39,Female,Finance,Laboratory Technician,7660,3,1,3,3,No,Married,5,34,1,5,0,08-07-2023,No
+1861,56,Male,Finance,Research Director,18640,22,3,4,2,No,Single,0,37,22,0,0,15-07-2007,No
+1340,44,Male,Finance,Sales Executive,10450,11,3,3,3,No,Married,6,5,12,3,0,01-10-2017,No
+1431,49,Male,IT,Sales Executive,8339,29,3,1,3,No,Married,0,2,33,2,0,03-10-2006,No
+1551,34,Male,Finance,Sales Executive,11932,32,3,1,2,Yes,Married,2,11,2,0,0,08-10-2011,No
+1833,24,Female,Finance,Laboratory Technician,8835,24,3,3,3,No,Married,7,32,18,3,0,26-09-2019,No
+1203,47,Female,Sales,Research Scientist,,7,3,4,3,Yes,Divorced,1,3,23,1,0,23-10-2006,No
+1630,48,Female,Human Resources,Research Scientist,15332,19,3,1,3,No,Married,4,21,9,2,0,22-11-2022,No
+1093,34,Female,Research & Development,Healthcare Representative,29158,18,2,4,3,No,Married,5,45,11,4,0,28-12-2021,No
+1558,51,Male,Research & Development,Sales Representative,16775,38,3,4,3,No,Married,6,1,44,1,0,14-07-2021,No
+1068,21,Male,Sales,Sales Representative,2987,5,4,3,3,No,Single,3,2,14,0,0,06-07-2007,No
+1622,24,Female,Research & Development,Research Director,7629,32,4,1,3,Yes,Single,2,23,30,2,1,24-11-2005,No
+1284,36,Female,Human Resources,Research Scientist,29775,18,3,1,3,No,Divorced,2,13,31,5,0,06-10-2011,No
+1844,18,Female,Marketing,Sales Representative,26461,10,3,3,3,No,Single,4,17,15,3,0,11-05-2015,No
+1434,36,Female,Research & Development,Manager,16726,24,3,2,3,No,Single,1,35,43,3,0,27-04-2023,No
+1153,30,Male,IT,Human Resources,21508,13,2,4,3,No,Married,0,2,36,0,0,04-08-2006,No
+1075,37,Male,IT,Sales Executive,12563,0,3,4,3,No,Married,3,56,25,1,0,25-09-2013,Yes
+1730,48,Male,IT,Human Resources,25377,27,5,4,3,No,Married,7,30,1,5,0,07-01-2018,No
+1446,31,Female,Research & Development,Laboratory Technician,,11,2,4,4,No,Married,0,18,0,0,0,26-09-2019,No
+1188,28,Female,Sales,Sales Executive,24911,5,3,2,4,No,Single,3,14,3,5,0,06-03-2014,No
+1271,18,Female,Human Resources,Healthcare Representative,14000,30,5,1,4,Yes,Divorced,3,29,31,0,0,28-10-2022,No
+1236,45,Male,Human Resources,Human Resources,17624,32,3,3,3,No,Single,1,50,44,0,0,13-10-2005,No
+1487,40,Male,Marketing,Laboratory Technician,23414,11,3,2,3,No,Single,2,43,11,3,0,13-05-2017,No
+1117,23,Male,Finance,Research Scientist,14984,8,2,1,3,Yes,Married,5,18,1,3,0,09-12-2022,No
+1943,37,Male,Marketing,Research Director,20222,17,4,1,3,No,Married,6,24,4,0,0,18-07-2011,No
+1512,53,Male,Sales,Research Scientist,27373,3,4,2,3,Yes,Single,4,12,16,5,0,06-11-2019,No
+1825,21,Female,Marketing,Manufacturing Director,16934,20,3,2,3,No,Single,5,37,11,5,0,16-09-2020,No
+1591,55,Female,Research & Development,Sales Executive,18230,38,4,1,3,No,Divorced,3,35,17,3,0,17-04-2021,No
+1126,21,Female,IT,Sales Executive,8947,6,4,4,3,Yes,Single,5,11,8,2,0,27-08-2015,No
+1116,19,Female,Finance,Sales Executive,9150,33,3,2,3,No,Single,7,28,8,1,1,02-08-2017,No
+1473,37,Female,Marketing,Research Scientist,7082,38,2,3,3,No,Married,7,32,16,0,0,31-05-2013,No
+1693,57,Female,Research & Development,Research Director,8511,31,4,1,4,No,Single,5,48,17,5,0,09-02-2019,No
+1057,24,Male,Sales,Healthcare Representative,25214,24,4,1,3,No,Single,7,45,1,4,0,18-06-2014,No
+1863,50,Male,Finance,Sales Representative,7813,22,5,3,3,No,Married,0,17,9,4,0,03-09-2005,No
+1912,33,Female,Research & Development,Sales Executive,21277,11,3,2,3,No,Single,2,13,26,1,0,27-10-2020,No
+1369,50,Male,Sales,Healthcare Representative,9988,2,3,4,3,No,Divorced,3,15,33,0,1,07-04-2006,No
+1268,43,Male,Sales,Sales Executive,21570,10,3,3,4,Yes,Divorced,6,28,1,1,0,02-10-2011,Yes
+1046,36,Male,IT,Healthcare Representative,23602,4,3,4,3,No,Single,0,29,19,4,0,12-05-2020,No
+1349,24,Female,IT,Manufacturing Director,18295,27,3,3,3,No,Single,0,8,40,2,0,16-02-2016,Yes
+1195,21,Male,Research & Development,Healthcare Representative,13391,15,3,1,4,No,Divorced,4,39,17,2,1,20-11-2017,No
+1999,39,Female,Finance,Healthcare Representative,4746,34,4,3,3,No,Divorced,0,38,9,2,1,20-07-2012,No
+1834,53,Female,Sales,Human Resources,9146,2,4,1,3,No,Married,7,56,19,1,0,22-01-2017,Yes
+1736,48,Male,Human Resources,Sales Executive,10393,15,3,1,3,Yes,Married,4,28,42,1,0,02-11-2013,No
+1263,56,Male,Marketing,Sales Representative,15903,36,2,2,4,No,Single,7,31,33,5,0,02-06-2010,No
+1443,38,Male,Research & Development,Healthcare Representative,24608,32,3,3,3,No,Single,6,30,14,5,0,10-06-2017,No
+1675,48,Female,Human Resources,Manufacturing Director,9573,35,3,1,4,Yes,Married,0,44,24,2,0,01-03-2014,No
+1304,40,Male,Sales,Sales Representative,8554,12,1,2,1,No,Married,5,52,31,1,0,27-07-2011,No
+1341,30,Female,Research & Development,Manufacturing Director,19199,39,3,1,2,No,Single,7,4,7,1,1,18-05-2006,No
+1966,43,Male,IT,Laboratory Technician,22106,36,2,4,3,No,Married,6,56,5,2,0,05-11-2022,No
+1149,20,Male,Sales,Manufacturing Director,17265,34,4,4,3,No,Married,7,57,33,0,0,02-05-2023,No
+1124,53,Female,Human Resources,Research Director,5231,5,3,1,3,Yes,Single,1,57,22,3,0,09-04-2007,No
+1786,19,Male,Research & Development,Manager,20072,25,4,3,4,No,Married,0,13,5,4,0,18-09-2020,No
+1050,49,Male,Marketing,Laboratory Technician,14158,16,4,1,3,No,Divorced,6,4,9,5,0,11-07-2017,No
+1353,36,Female,IT,Manufacturing Director,15220,34,3,1,3,No,Married,5,46,21,3,0,25-02-2013,No
+1927,30,Male,Sales,Manager,18581,11,2,1,3,No,Single,6,33,7,5,1,22-07-2010,No
+1142,29,Male,Human Resources,Research Scientist,20441,21,4,1,3,Yes,Married,1,43,3,0,0,24-09-2012,No
+1470,49,Male,Research & Development,Manufacturing Director,18614,0,5,2,3,No,Single,0,5,11,3,0,17-07-2008,No
+1399,31,Male,IT,Manager,26380,37,2,4,2,No,Married,1,7,22,1,0,17-11-2006,No
+1625,27,Female,IT,Manufacturing Director,21418,21,2,3,3,No,Single,0,35,11,3,0,02-10-2015,No
+1320,31,Male,Sales,Manager,10818,31,4,2,2,Yes,Single,5,19,2,3,0,21-08-2019,No
+1019,36,Female,IT,Sales Representative,19984,30,4,2,3,No,Married,4,51,1,0,0,11-12-2021,No
+1809,59,Female,Finance,Research Director,12615,35,3,3,3,No,Single,7,56,31,3,1,10-10-2016,No
+1790,22,Male,Sales,Research Scientist,22527,34,2,1,3,No,Married,0,31,9,5,1,16-01-2015,No
+1808,34,Male,Finance,Manufacturing Director,15501,1,4,1,2,No,Divorced,5,20,34,3,0,20-12-2022,No
+1407,24,Male,Finance,Research Scientist,24744,25,4,2,3,Yes,Married,4,21,15,1,0,02-06-2008,No
+1537,22,Male,Sales,Sales Representative,25551,38,4,1,3,No,Married,5,34,40,4,0,14-12-2005,No
+1620,36,Female,Marketing,Manager,2612,4,5,1,3,No,Single,6,59,34,4,0,18-08-2023,No
+1038,29,Male,Research & Development,Laboratory Technician,29855,17,2,4,4,Yes,Married,4,2,39,5,0,11-04-2021,No
+1175,37,Male,Finance,Manufacturing Director,6647,18,4,4,2,No,Single,1,26,36,3,0,25-04-2016,No
+1245,21,Male,IT,Laboratory Technician,8393,13,3,3,3,Yes,Divorced,5,12,39,5,0,18-12-2017,No
+1828,54,Male,IT,Human Resources,5308,18,4,4,3,No,Married,2,47,22,5,0,21-11-2006,No
+1667,54,Male,Research & Development,Research Scientist,25139,9,3,3,4,No,Single,4,34,27,4,0,15-12-2012,No
+1754,41,Male,Sales,Research Scientist,6035,26,4,3,2,No,Single,1,3,0,4,0,02-06-2007,Yes
+1858,46,Female,Research & Development,Laboratory Technician,11587,17,3,2,3,Yes,Married,4,42,16,2,0,11-08-2018,No
+1154,36,Female,Sales,Laboratory Technician,24429,0,3,4,2,No,Married,6,38,19,0,0,07-03-2021,No
+1287,42,Male,Research & Development,Research Director,26161,2,2,1,3,No,Single,2,19,30,0,0,29-06-2005,No
+1602,49,Female,Sales,Laboratory Technician,2269,19,3,1,4,No,Married,1,57,39,3,0,09-07-2013,No
+1569,41,Male,Research & Development,Research Scientist,8065,7,2,4,4,No,Divorced,0,43,21,3,1,15-07-2021,No
+1743,29,Male,Human Resources,Laboratory Technician,14816,1,3,1,4,Yes,Divorced,4,52,3,4,0,27-04-2013,No
+1017,23,Female,Research & Development,Research Scientist,16907,3,2,4,3,No,Single,6,56,31,4,0,30-06-2011,No
+1127,50,Male,Marketing,Sales Executive,16464,35,3,4,3,Yes,Married,6,15,35,3,1,22-05-2010,No
+1322,43,Male,IT,Healthcare Representative,21310,4,3,4,4,No,Single,4,23,39,2,0,05-07-2008,No
+1255,24,Male,Research & Development,Laboratory Technician,11592,5,3,2,4,No,Single,5,54,27,2,0,09-04-2009,No
+1657,44,Male,Marketing,Manager,24750,20,2,4,3,No,Married,6,11,2,2,0,27-11-2020,No
+1964,57,Female,Research & Development,Human Resources,22825,3,2,3,3,Yes,Single,4,20,42,2,0,23-04-2012,No
+1190,46,Male,Sales,Manufacturing Director,22525,36,1,,3,No,Married,0,19,37,1,1,16-09-2022,No
+1115,41,Female,Human Resources,Healthcare Representative,9346,6,3,3,4,No,Married,2,44,44,3,0,30-11-2009,No
+1616,28,Male,Sales,Laboratory Technician,24323,18,3,2,3,No,Single,5,16,25,0,0,03-01-2016,No
+1606,31,Male,Research & Development,Laboratory Technician,14632,34,3,2,2,No,Married,4,58,37,0,0,27-06-2020,No
+1180,57,Male,Research & Development,Manager,25931,15,3,4,3,Yes,Single,1,2,41,4,0,29-10-2017,No
+1301,52,Male,Research & Development,Manager,29806,0,2,4,3,No,Married,4,20,15,5,0,03-09-2007,No
+1759,48,Female,Finance,Sales Representative,2027,38,3,2,2,Yes,Married,3,29,7,2,1,06-07-2010,No
+1712,48,Female,IT,Research Director,14978,22,3,3,4,No,Single,0,18,35,5,0,22-02-2021,No
+1723,23,Female,Marketing,Sales Executive,16707,13,2,4,4,Yes,Single,7,23,20,3,0,27-10-2013,No
+1685,51,Female,Sales,Sales Representative,14270,6,4,2,1,No,Married,5,9,37,1,0,03-04-2011,No
+1979,41,Male,Sales,Manager,19091,19,5,1,3,No,Single,5,23,40,2,0,13-02-2019,No
+1517,20,Female,Marketing,Sales Executive,20876,22,3,1,3,No,Married,6,24,17,0,0,07-05-2014,No
+1984,42,Female,Marketing,Research Scientist,5926,38,4,2,3,No,Married,7,49,6,3,0,20-11-2019,No
+1045,58,Male,Marketing,Sales Executive,12306,18,3,4,4,No,Divorced,7,58,40,0,0,01-07-2023,No
+1909,21,Female,Marketing,Manager,16500,39,2,1,3,No,Single,1,29,23,4,1,15-05-2019,No
+1157,41,Male,Marketing,Laboratory Technician,5424,24,3,2,3,Yes,Divorced,7,37,1,0,0,15-05-2009,No
+1851,51,Female,Sales,Sales Representative,18514,21,2,2,4,No,Married,4,28,35,5,0,13-04-2018,No
+1171,21,Female,Marketing,Laboratory Technician,14467,12,3,4,3,No,Married,6,22,4,5,0,21-02-2024,No
+1016,39,Male,Finance,Laboratory Technician,3572,13,3,2,3,Yes,Single,3,15,38,2,0,21-12-2019,No
+1511,49,Female,Finance,Healthcare Representative,24330,32,2,3,3,Yes,Married,1,15,9,2,0,20-12-2005,Yes
+1048,46,Female,Research & Development,Manufacturing Director,10170,7,2,2,3,No,Married,3,22,37,5,1,12-08-2015,No
+1971,35,Male,Marketing,Manufacturing Director,8756,29,3,,2,No,Single,6,45,11,5,0,14-12-2014,No
+1940,47,Male,Finance,Sales Representative,9148,32,1,3,3,No,Single,2,29,25,5,0,17-01-2011,No
+1515,22,Male,Marketing,Research Director,21555,12,3,4,4,No,Married,1,10,40,3,0,12-10-2011,Yes
+1952,43,Female,IT,Research Director,7439,32,3,1,3,Yes,Married,4,5,32,3,0,30-06-2019,No
+1480,30,Female,IT,Healthcare Representative,29715,26,2,3,2,No,Married,7,24,0,1,1,13-03-2007,No
+1283,38,Female,Sales,Manufacturing Director,23279,6,2,,3,Yes,Single,2,59,42,0,1,10-08-2010,No
+1718,27,Female,IT,Manufacturing Director,,6,5,3,2,No,Married,0,19,35,1,0,26-01-2020,No
+1877,49,Female,Research & Development,Manufacturing Director,8849,0,2,3,3,No,Married,7,26,23,4,0,23-06-2019,No
+1225,30,Male,IT,Research Scientist,15799,28,4,3,3,Yes,Single,7,38,22,3,0,18-01-2007,Yes
+1026,34,Female,Sales,Research Scientist,9115,17,2,4,3,Yes,Married,0,18,2,0,1,28-12-2019,Yes
+1954,50,Male,Finance,Manufacturing Director,21041,17,3,3,3,No,Married,3,12,40,2,1,19-08-2023,No
+1437,56,Male,Finance,Human Resources,2339,11,3,3,3,No,Single,3,32,35,5,1,12-01-2015,No
+1951,30,Female,Research & Development,Sales Executive,24946,17,5,2,3,No,Married,1,5,43,0,1,20-06-2005,No
+1364,22,Male,Sales,Manager,9645,32,4,2,4,No,Single,7,37,27,5,0,09-04-2014,No
+1229,25,Male,Marketing,Sales Executive,9591,18,4,2,3,No,Divorced,1,7,19,0,0,30-06-2017,No
+1037,52,Male,Sales,Manager,17361,13,3,4,3,No,Married,2,33,31,1,0,13-08-2007,No
+1965,42,Female,Marketing,Sales Executive,4786,33,2,2,3,No,Married,6,38,44,5,0,18-05-2007,No
+1374,55,Female,IT,Laboratory Technician,22784,5,5,2,3,No,Married,5,46,34,4,0,29-11-2011,No
+1469,57,Male,Marketing,Sales Representative,9617,6,2,4,2,No,Married,7,46,5,0,0,10-03-2019,No
+1967,31,Male,Research & Development,Manufacturing Director,18975,22,3,1,3,Yes,Married,4,49,28,3,1,25-05-2018,Yes
+1850,59,Female,IT,Human Resources,6739,14,2,,4,No,Married,2,37,42,0,0,12-11-2011,No
+1704,23,Male,Marketing,Sales Representative,10732,35,3,1,3,No,Single,5,16,31,3,0,12-05-2020,No
+1841,45,Female,Human Resources,Research Scientist,29982,34,2,2,3,No,Single,2,25,2,1,0,01-11-2018,No
+1194,58,Female,IT,Manager,12366,12,4,1,4,Yes,Married,6,50,5,4,0,10-05-2018,No
+1854,30,Female,Human Resources,Sales Executive,13529,34,4,3,2,Yes,Single,4,43,10,4,0,01-11-2022,No
+1864,53,Male,Finance,Research Director,27570,36,3,3,3,No,Married,3,1,34,2,0,23-05-2014,No
+1503,54,Male,Research & Development,Sales Representative,22272,22,2,3,3,No,Single,1,25,15,5,0,17-12-2019,No
+1969,19,Male,Finance,Research Director,3857,27,2,2,3,No,Single,6,36,33,3,0,15-05-2010,No
+1830,28,Female,Marketing,Manufacturing Director,11246,24,2,1,3,No,Divorced,2,58,35,2,0,31-07-2009,No
+1579,22,Male,Sales,Laboratory Technician,12791,17,3,3,3,No,Single,1,49,3,5,0,19-05-2009,No
+1968,56,Female,Finance,Sales Executive,7391,21,5,1,3,No,Single,3,30,27,5,0,06-07-2018,No
+1162,35,Male,Sales,Manager,10035,8,4,3,3,No,Married,5,7,25,1,0,17-12-2023,No
+1908,33,Female,Research & Development,Research Director,24276,6,4,3,3,No,Married,4,41,4,1,0,06-12-2016,No
+1152,56,Female,Research & Development,Human Resources,9324,26,3,2,3,No,Divorced,6,41,15,3,0,15-07-2021,No
+1801,30,Female,Finance,Manager,12750,2,3,2,3,No,Married,4,12,29,1,0,29-01-2020,No
+1993,36,Female,Research & Development,Healthcare Representative,20343,28,2,1,4,No,Married,1,50,3,1,0,22-04-2005,No
+1755,36,Female,Research & Development,Manager,13236,36,,3,3,Yes,Divorced,6,41,7,5,0,07-10-2010,No
+1111,50,Female,IT,Healthcare Representative,21397,19,3,3,3,No,Married,4,9,41,0,0,02-03-2019,No
+1226,51,Male,Finance,Healthcare Representative,10721,23,5,3,3,No,Single,1,51,35,2,0,19-05-2019,No
+1688,36,Male,Marketing,Sales Executive,23236,27,2,2,3,No,Single,4,20,32,3,0,14-03-2010,No
+1103,18,Female,Human Resources,Sales Executive,15979,3,2,3,3,No,Single,6,39,26,0,0,30-12-2011,No
+1421,47,Female,IT,Human Resources,29215,14,4,4,3,No,Single,3,43,42,4,0,23-10-2016,No
+1419,39,Female,Research & Development,Sales Executive,19998,3,3,2,3,No,Single,7,21,33,3,0,19-06-2007,No
+1750,58,Male,Finance,Sales Executive,26662,29,3,2,2,Yes,Married,4,48,38,2,0,27-08-2020,Yes
+1586,46,Female,Human Resources,Research Scientist,8269,21,3,,3,Yes,Single,5,33,3,5,0,20-09-2017,No
+1780,54,Male,Sales,Research Director,7421,35,1,2,4,No,Married,0,18,15,0,0,21-08-2019,Yes
+1672,44,Male,Finance,Research Scientist,28691,13,5,4,3,No,Divorced,2,34,18,3,0,11-04-2007,No
+1119,22,Male,Marketing,Sales Executive,2867,10,5,3,3,Yes,Married,7,52,37,4,0,26-07-2006,No
+1053,37,Female,Human Resources,Research Director,27576,10,3,3,3,Yes,Single,3,49,34,3,0,23-05-2005,No
+1151,29,Female,Research & Development,Healthcare Representative,19357,36,2,1,2,No,Married,3,31,5,3,0,16-01-2011,No
+1403,58,Male,Marketing,Human Resources,16916,36,3,2,3,No,Married,7,33,43,0,0,21-04-2007,No
+1945,23,Female,IT,Sales Representative,5589,22,3,2,3,No,Single,3,49,0,5,1,30-09-2005,No
+1207,58,Female,IT,Human Resources,23096,30,3,3,4,No,Single,5,59,32,2,0,28-09-2016,Yes
+1658,21,Male,Human Resources,Manufacturing Director,16617,23,3,4,3,No,Single,6,43,39,4,0,21-05-2022,No
+1843,19,Female,Research & Development,Research Scientist,2209,13,2,1,3,No,Married,6,45,1,3,0,10-01-2007,No
+1762,57,Male,Finance,Sales Executive,7452,5,3,4,3,No,Single,1,17,16,4,0,08-07-2014,No
+1008,26,Male,Finance,Research Scientist,22056,2,3,1,3,No,Single,6,24,29,5,0,20-04-2020,No
+1807,22,Female,Sales,Human Resources,29917,36,3,4,4,No,Single,6,21,20,3,0,23-04-2008,No
+1036,54,Male,IT,Sales Representative,27611,23,2,3,4,No,Single,2,59,28,1,0,05-03-2009,No
+1452,38,Male,Human Resources,Healthcare Representative,25602,39,4,3,3,No,Single,6,52,40,0,0,30-12-2006,Yes
+1651,45,Female,Sales,Human Resources,22694,33,3,2,3,No,Single,1,52,23,0,0,14-07-2011,No
+1253,31,Male,Human Resources,Manufacturing Director,17690,21,4,4,3,No,Married,3,18,11,1,0,17-10-2011,No
+1303,55,Female,Research & Development,Sales Executive,13764,23,2,4,3,Yes,Married,4,56,15,4,0,22-10-2007,No
+1746,40,Female,Human Resources,Sales Representative,14131,0,4,1,3,No,Married,7,3,6,1,0,19-03-2010,No
+1571,35,Female,Marketing,Sales Executive,21372,25,3,4,1,No,Divorced,1,14,4,3,0,16-06-2010,No
+1623,35,Male,Human Resources,Sales Executive,26450,37,3,3,3,No,Single,2,59,25,2,0,27-03-2016,No
+1732,56,Male,Human Resources,Sales Representative,25595,23,3,3,3,No,Single,6,24,17,3,0,19-05-2014,No
+1891,47,Female,Marketing,Manager,13711,13,4,4,3,No,Divorced,0,42,12,0,0,29-06-2005,No
+1262,30,Male,IT,Laboratory Technician,18485,9,2,1,3,Yes,Married,7,20,1,4,0,12-07-2010,Yes
+1610,53,Male,Finance,Sales Executive,9770,13,3,4,2,No,Married,6,12,35,1,0,27-10-2009,No
+1297,36,Male,Marketing,Sales Representative,20608,34,4,2,3,No,Single,6,28,16,1,0,04-02-2007,No
+1414,18,Female,Finance,Healthcare Representative,10709,9,3,3,3,No,Married,5,34,41,3,0,07-10-2023,No
+1150,53,Male,IT,Laboratory Technician,6438,0,3,4,3,No,Married,0,13,25,0,0,20-02-2013,No
+1788,40,Male,Marketing,Laboratory Technician,17234,9,5,3,3,No,Married,3,12,7,2,0,16-09-2020,No
+1640,46,Male,IT,Research Director,23085,13,3,2,3,Yes,Single,7,4,5,4,0,09-05-2017,No
+1889,29,Male,IT,Healthcare Representative,9940,35,3,3,2,No,Married,6,47,31,1,0,22-05-2010,No
+1550,51,Female,Human Resources,Sales Executive,18863,22,4,4,3,No,Married,5,4,0,1,1,29-03-2022,No
+1886,20,Female,Sales,Sales Representative,29724,35,3,3,3,No,Single,3,16,17,1,0,22-01-2019,No
+1488,50,Male,Human Resources,Manager,26105,5,5,3,3,Yes,Single,0,51,43,4,1,10-07-2022,No
+1147,27,Male,Marketing,Research Director,25149,28,3,2,3,No,Married,3,24,30,4,0,10-04-2011,No
+1146,19,Male,Finance,Manufacturing Director,15317,21,3,3,4,No,Single,2,30,5,1,0,22-12-2012,No
+1720,23,Male,Finance,Manager,29439,34,2,4,3,No,Single,6,34,33,0,0,18-09-2021,No
+1931,47,Female,Sales,Sales Representative,17202,31,4,1,3,No,Married,4,10,10,0,0,28-01-2019,No
+1739,55,Male,IT,Healthcare Representative,3014,17,3,,3,No,Single,0,39,34,5,0,31-07-2020,No
+1659,30,Female,Human Resources,Healthcare Representative,22617,8,2,4,3,No,Married,3,57,27,3,0,08-06-2023,No
+1348,25,Male,Sales,Sales Representative,10660,19,2,1,3,No,Single,1,22,18,0,0,20-02-2022,No
+1463,35,Male,Sales,Manager,10365,4,3,4,3,No,Divorced,1,32,35,2,0,19-01-2024,No
+1325,27,Male,IT,Manufacturing Director,13034,5,3,2,3,Yes,Single,1,59,30,1,0,17-10-2009,No
+1186,24,Male,IT,Laboratory Technician,26165,15,3,1,2,No,Single,6,22,42,1,0,27-05-2023,No
+1123,37,Male,Finance,Laboratory Technician,20992,17,4,1,3,No,Married,1,15,41,0,0,21-01-2016,No
+1853,28,Male,Human Resources,Sales Executive,21152,3,2,1,3,No,Married,6,45,6,3,0,31-12-2020,No
+1608,58,Female,Finance,Research Director,19013,3,4,2,3,Yes,Single,6,24,19,1,1,30-03-2008,No
+1143,35,Male,Finance,Healthcare Representative,17612,38,2,4,4,No,Single,4,56,14,3,0,02-04-2007,No
+1958,58,Female,Sales,Human Resources,19135,11,1,2,3,No,Single,6,18,44,4,0,08-11-2019,No
+1197,22,Female,IT,Research Scientist,28390,10,1,2,3,Yes,Married,3,26,25,4,0,03-01-2008,No
+1609,54,Male,IT,Manufacturing Director,5332,28,3,4,3,Yes,Married,6,47,0,1,0,11-11-2019,Yes
+1279,21,Female,IT,Research Director,,15,5,1,3,Yes,Married,2,1,6,1,1,08-04-2008,No
+1293,31,Male,Research & Development,Sales Executive,22423,29,,4,3,No,Single,2,41,10,2,0,15-05-2007,No
+1400,59,Male,IT,Manufacturing Director,25841,21,2,2,3,Yes,Married,2,26,21,2,1,31-12-2021,Yes
+1122,45,Female,Human Resources,Human Resources,19225,32,3,4,3,No,Divorced,1,26,24,1,0,27-01-2010,No
+1183,47,Male,Sales,Research Director,27007,36,3,2,3,No,Single,0,3,24,0,0,20-07-2009,No
+1202,38,Male,IT,Manufacturing Director,25422,8,3,2,3,No,Single,5,45,44,4,0,06-07-2015,No
+1438,21,Female,Marketing,Manufacturing Director,13837,2,3,2,4,No,Single,6,59,32,0,1,04-10-2020,No
+1246,49,Male,IT,Laboratory Technician,18359,31,3,4,3,No,Married,7,38,44,5,0,06-05-2021,No
+1415,46,Female,Human Resources,Manufacturing Director,8438,2,3,2,3,Yes,Married,2,3,18,5,1,16-05-2017,No
+1932,28,Male,IT,Human Resources,11476,2,4,1,3,No,Single,0,56,44,0,0,11-11-2021,No
+1765,50,Female,Human Resources,Research Scientist,,36,3,3,3,No,Single,0,38,22,3,0,18-10-2013,No
+1906,35,Female,IT,Laboratory Technician,15118,1,4,4,3,No,Married,2,11,20,4,0,14-04-2011,No
+1835,50,Female,IT,Healthcare Representative,,31,2,3,2,Yes,Single,6,13,33,2,0,04-10-2014,No
+1887,26,Male,Research & Development,Healthcare Representative,6722,14,2,4,3,No,Single,3,46,13,3,0,21-12-2005,No
+1129,44,Female,IT,Manufacturing Director,18910,14,2,1,4,Yes,Single,7,25,8,3,0,02-04-2009,No
+1637,30,Male,Human Resources,Healthcare Representative,14168,3,4,3,3,No,Divorced,2,46,34,2,0,10-04-2018,No
+1402,31,Male,Sales,Manufacturing Director,20851,12,3,4,3,Yes,Single,1,14,24,3,0,04-03-2009,No
+1784,38,Female,Marketing,Research Director,17949,9,4,2,3,No,Single,2,42,11,0,1,01-08-2019,No
+1770,45,Female,Human Resources,Laboratory Technician,11267,22,5,1,3,No,Single,2,47,33,3,0,06-01-2020,No
+1735,46,Male,Research & Development,Manufacturing Director,17594,25,2,1,4,No,Single,6,24,36,4,0,07-05-2020,No
+1913,59,Female,Finance,Manager,6396,37,2,4,3,No,Married,7,40,9,4,0,10-04-2009,No
+1219,55,Female,Human Resources,Research Scientist,11834,37,3,4,3,No,Single,4,10,17,2,0,08-12-2011,No
+1641,56,Female,Marketing,Sales Executive,10058,0,,3,3,No,Divorced,0,23,33,4,0,26-09-2011,No
+1915,37,Female,Sales,Sales Executive,2330,36,4,1,3,No,Divorced,7,39,8,0,1,08-01-2006,No
+1752,21,Male,Marketing,Research Director,5343,24,2,4,3,No,Divorced,1,58,25,0,0,23-04-2007,No
+1806,40,Female,Sales,Healthcare Representative,13970,19,3,4,3,No,Married,4,42,29,5,0,23-09-2010,No
+1919,44,Female,Finance,Healthcare Representative,,31,3,3,3,No,Single,4,37,43,2,0,07-02-2005,No
+1624,43,Male,IT,Manufacturing Director,7820,21,5,4,1,Yes,Single,2,21,4,4,0,21-03-2023,No
+1874,47,Female,Finance,Research Scientist,21929,17,3,4,3,Yes,Married,3,51,24,0,1,30-03-2013,No
+1760,25,Male,Research & Development,Human Resources,5496,1,5,3,2,Yes,Single,5,9,38,5,0,04-04-2011,No
+1386,20,Male,IT,Laboratory Technician,8584,19,5,4,2,No,Married,5,40,28,4,0,10-12-2010,No
+1972,38,Male,Sales,Research Director,15928,8,3,3,3,Yes,Married,4,30,43,3,1,21-06-2006,No
+1509,27,Male,Human Resources,Human Resources,26698,1,3,4,3,No,Married,5,9,37,3,0,02-02-2014,No
+1267,32,Male,IT,Human Resources,19644,1,3,2,4,No,Married,6,38,26,1,0,08-09-2023,No
+1819,59,Female,Marketing,Human Resources,17898,4,3,1,3,No,Married,5,14,29,5,0,08-08-2008,No
+1441,30,Female,Sales,Manufacturing Director,16344,10,2,2,3,No,Married,2,48,43,4,0,14-02-2012,No
+1496,22,Female,Sales,Laboratory Technician,23582,24,2,2,4,No,Single,3,1,17,2,0,29-12-2014,Yes
+1112,41,Female,Sales,Research Scientist,29789,18,3,4,3,No,Married,0,21,23,4,0,17-01-2008,No
+1691,51,Male,Finance,Sales Executive,18459,26,3,2,2,Yes,Single,4,36,25,3,0,26-11-2014,No
+1232,18,Male,IT,Manager,10393,6,3,3,3,No,Single,1,45,6,0,0,03-02-2013,No
+1869,19,Male,IT,Sales Representative,20671,3,3,3,3,No,Married,6,48,34,5,1,11-11-2014,No
+1607,39,Male,IT,Healthcare Representative,18684,39,3,2,3,Yes,Single,3,13,25,4,1,08-04-2021,Yes
+1671,43,Female,Sales,Sales Representative,20008,14,3,4,4,No,Single,5,5,37,0,0,06-09-2005,No
+1373,33,Male,Finance,Research Director,8685,29,2,2,3,No,Married,2,47,33,5,0,07-01-2023,Yes
+1981,47,Male,Sales,Human Resources,24144,23,3,1,3,No,Married,1,53,17,1,0,30-12-2006,No
+1842,56,Male,Finance,Sales Executive,17530,19,3,3,3,No,Single,0,40,21,3,0,21-10-2022,No
+1233,49,Male,Sales,Laboratory Technician,7529,6,3,1,3,Yes,Single,4,34,6,0,0,06-03-2008,Yes
+1785,42,Female,Finance,Manufacturing Director,19294,38,2,2,3,No,Divorced,3,45,24,0,0,19-06-2018,No
+1676,42,Male,Human Resources,Manager,16638,32,3,4,3,No,Single,0,56,0,0,0,19-10-2014,No
+1317,48,Male,Human Resources,Manufacturing Director,4966,36,3,3,4,No,Divorced,1,34,10,5,0,17-07-2008,No
+1648,58,Male,Marketing,Laboratory Technician,29275,22,3,4,3,No,Single,3,59,43,1,0,06-08-2017,No
+1410,25,Female,Sales,Research Scientist,2608,33,3,4,3,Yes,Married,7,9,34,1,0,11-02-2013,No
+1898,20,Female,Research & Development,Sales Representative,20188,37,2,3,3,No,Divorced,2,26,16,1,0,21-11-2013,No
+1709,37,Male,Marketing,Manufacturing Director,23225,19,2,1,3,Yes,Married,4,33,30,0,0,12-11-2013,No
+1358,21,Male,Research & Development,Sales Representative,3846,1,3,4,3,No,Single,2,40,15,0,0,21-03-2021,No
+1258,25,Male,Finance,Manager,20742,29,4,1,3,No,Married,7,49,9,2,0,29-07-2023,No
+1744,51,Male,Research & Development,Sales Representative,2471,34,3,3,3,Yes,Married,2,17,4,2,0,20-08-2020,No
+1627,33,Female,Research & Development,Research Scientist,3118,24,3,4,3,No,Divorced,2,57,25,0,0,15-05-2008,No
+1632,36,Male,Sales,Laboratory Technician,16598,7,3,1,3,No,Married,2,31,18,1,1,26-08-2007,No
+1282,46,Male,Marketing,Research Scientist,25132,23,4,1,4,No,Single,2,31,1,1,0,16-12-2006,No
+1376,48,Male,Finance,Laboratory Technician,6782,5,1,2,3,No,Single,3,10,17,2,0,05-04-2015,No
+1384,19,Male,IT,Manufacturing Director,3694,9,5,2,3,Yes,Single,0,12,42,2,0,09-12-2019,No
+1224,48,Male,Finance,Research Director,16784,15,4,1,3,No,Married,7,42,33,5,0,08-12-2017,Yes
+1953,35,Female,Human Resources,Research Scientist,20309,33,3,2,2,No,Single,6,2,24,4,0,07-12-2007,No
+1814,50,Male,Human Resources,Sales Representative,18602,14,1,3,3,No,Married,2,5,32,5,0,20-11-2015,No
+1472,36,Male,IT,Healthcare Representative,24383,17,3,4,4,No,Single,7,45,15,3,0,01-07-2022,No
+1347,57,Female,Sales,Research Scientist,15212,39,3,2,3,No,Married,4,11,7,3,0,03-05-2023,No
+1505,37,Male,Marketing,Manufacturing Director,25446,10,2,2,3,Yes,Married,5,47,31,1,0,08-08-2009,No
+1639,57,Female,Finance,Human Resources,27852,12,4,3,3,No,Single,3,53,4,5,0,01-10-2009,No
+1987,31,Male,Sales,Human Resources,17370,24,2,2,3,Yes,Divorced,7,22,26,0,1,06-04-2008,No
+1928,35,Female,Finance,Research Scientist,5166,29,2,1,4,No,Single,1,39,17,3,0,26-01-2018,No
+1905,47,Male,IT,Manager,6142,0,3,1,4,No,Single,1,20,36,4,0,16-01-2012,No
+1619,23,Female,Sales,Human Resources,6641,2,3,3,2,No,Married,7,52,28,4,0,12-05-2009,No
+1855,53,Male,IT,Sales Representative,18468,35,3,2,4,No,Married,1,57,19,0,0,17-01-2008,No
+1803,56,Male,Sales,Research Director,28074,33,3,2,3,No,Married,1,54,29,1,0,24-12-2015,No
+1645,31,Male,Finance,Manufacturing Director,3513,28,3,3,3,Yes,Single,0,38,6,3,0,23-10-2014,Yes
+1846,24,Male,IT,Research Director,5382,4,4,,4,Yes,Married,5,5,18,4,0,13-10-2022,No
+1556,48,Female,IT,Research Scientist,4841,5,3,4,3,No,Single,6,18,18,4,0,10-06-2009,No
+1957,44,Male,IT,Manufacturing Director,22051,37,3,4,2,No,Single,2,43,14,0,0,19-04-2020,No
+1577,39,Male,Marketing,Research Scientist,28178,3,3,1,3,No,Single,2,20,18,1,0,27-04-2013,No
+1795,30,Male,Research & Development,Research Scientist,7712,4,3,3,3,No,Married,6,18,38,4,0,24-09-2018,No
+1085,47,Female,Human Resources,Manager,11512,30,4,4,3,No,Married,6,19,16,2,0,27-02-2019,No
+1242,21,Female,Marketing,Research Director,27462,36,4,3,3,Yes,Married,7,11,10,4,0,11-08-2006,No
+1698,20,Male,Research & Development,Laboratory Technician,22130,13,,3,4,No,Single,0,11,33,0,0,23-12-2010,No
+1159,50,Male,Marketing,Sales Executive,27933,10,2,1,3,No,Single,7,10,15,0,0,07-06-2019,No
+1524,31,Female,Research & Development,Research Director,19170,11,4,2,3,No,Single,6,49,32,0,0,21-12-2013,No
+1035,20,Male,Marketing,Sales Executive,8347,3,4,2,3,No,Married,5,10,17,2,1,25-09-2012,No
+1540,47,Male,IT,Manager,9959,37,3,1,4,No,Divorced,6,57,11,5,1,04-03-2011,Yes
+1170,22,Male,Finance,Manufacturing Director,18855,21,3,3,3,No,Married,4,35,0,2,0,01-12-2021,No
+1654,41,Male,IT,Research Scientist,8864,3,3,4,3,No,Single,0,31,43,2,0,30-06-2014,No
+1890,22,Female,Finance,Research Director,22842,5,2,3,4,No,Married,6,30,17,1,0,23-06-2014,No
+1857,20,Male,Sales,Manager,12225,36,3,3,3,No,Single,7,23,30,4,0,04-06-2006,No
+1847,20,Male,Human Resources,Sales Executive,20876,16,4,4,3,No,Single,7,21,9,0,0,24-04-2007,No
+1944,23,Male,Sales,Sales Executive,9101,31,2,1,2,No,Married,6,57,7,5,1,25-06-2020,No
+1733,50,Female,Marketing,Laboratory Technician,13492,27,4,2,4,No,Single,0,6,31,0,1,16-04-2008,Yes
+1095,30,Male,IT,Healthcare Representative,6841,25,5,2,3,No,Single,7,33,18,4,0,08-08-2013,No
+1563,25,Female,IT,Research Scientist,4893,1,3,4,3,No,Single,4,10,44,3,0,01-08-2016,No
+1240,23,Male,Research & Development,Manufacturing Director,11828,26,2,2,3,No,Married,2,6,27,0,0,16-03-2017,No
+1742,44,Male,Marketing,Manufacturing Director,26935,21,3,3,3,Yes,Married,3,10,44,5,0,22-01-2019,No
+1574,18,Female,Marketing,Sales Representative,21977,5,,3,3,No,Single,3,5,3,3,0,21-02-2020,No
+1690,59,Male,Human Resources,Sales Executive,12376,18,2,1,3,No,Single,1,2,0,3,0,10-11-2020,No
+1460,48,Male,Human Resources,Sales Executive,27167,6,3,1,3,Yes,Married,1,7,41,4,1,28-09-2009,No
+1553,31,Male,IT,Manager,20160,19,3,2,3,Yes,Single,3,27,38,0,0,31-07-2007,No
+1888,18,Female,Sales,Manufacturing Director,20590,4,3,4,4,No,Married,7,52,21,2,0,22-11-2012,No
+1206,50,Female,Marketing,Human Resources,21756,28,3,2,2,No,Married,0,22,11,5,0,21-02-2022,No
+1392,33,Male,IT,Sales Executive,24431,10,3,2,4,No,Single,5,13,17,5,0,21-01-2006,No
+1794,36,Male,Marketing,Manufacturing Director,13302,29,,4,3,No,Married,5,34,39,5,0,20-04-2010,No
+1397,26,Male,Marketing,Laboratory Technician,13012,6,3,3,3,Yes,Single,3,10,13,0,0,05-03-2008,No
+1766,43,Male,IT,Manager,10648,26,3,2,3,No,Married,6,8,21,2,0,12-10-2011,No
+1848,52,Male,IT,Research Scientist,18906,13,3,3,2,Yes,Single,1,41,12,0,0,13-06-2020,No
+1217,22,Male,Human Resources,Manufacturing Director,20649,7,4,1,2,No,Married,4,16,36,5,0,20-03-2013,No
+1004,36,Male,IT,Research Director,23633,18,3,4,2,Yes,Married,7,47,1,3,0,20-10-2018,No
+1768,23,Male,IT,Research Scientist,15147,20,4,3,3,No,Divorced,4,9,1,2,0,02-04-2011,Yes
+1642,53,Female,Marketing,Human Resources,20897,38,1,2,3,Yes,Single,0,6,6,5,0,19-04-2013,No
+1929,42,Male,IT,Research Scientist,9200,30,1,1,2,No,Married,5,22,43,0,0,29-09-2021,No
+1612,50,Female,Finance,Research Director,19917,36,4,1,3,No,Married,3,47,24,3,0,27-04-2014,No
+1738,49,Male,IT,Manufacturing Director,8285,14,3,4,4,No,Single,2,30,1,0,0,16-10-2015,No
+1546,36,Male,Human Resources,Manager,6317,27,2,1,4,Yes,Married,5,30,4,2,0,10-12-2005,No
+1725,22,Female,Marketing,Healthcare Representative,10896,23,4,2,4,No,Single,3,51,28,0,1,01-12-2021,No
+1683,58,Male,Finance,Sales Executive,14123,32,3,2,3,No,Married,4,9,0,1,0,22-06-2008,No
+1098,44,Female,Research & Development,Research Director,28258,31,5,2,4,No,Single,3,44,29,3,0,08-07-2018,No
+1804,49,Female,Sales,Sales Representative,10603,17,1,4,3,No,Single,5,11,19,3,0,09-07-2019,No
+1727,21,Male,Finance,Research Director,4919,23,2,4,3,No,Single,2,36,23,5,0,13-11-2010,No
+1573,20,Female,Research & Development,Research Director,21231,25,2,2,4,No,Single,3,37,39,1,0,05-06-2023,Yes
+1406,36,Male,Human Resources,Laboratory Technician,22455,29,4,4,3,No,Divorced,5,42,13,0,0,23-12-2021,No
+1502,58,Male,Research & Development,Human Resources,2982,20,4,1,2,No,Single,1,27,0,5,0,18-09-2006,Yes
+1047,55,Male,IT,Laboratory Technician,19532,22,5,4,4,Yes,Single,3,25,21,3,0,18-09-2019,No
+1032,21,Male,Finance,Laboratory Technician,12085,30,3,3,2,Yes,Single,4,37,9,4,0,21-01-2018,Yes
+1779,53,Female,Human Resources,Sales Executive,5552,10,3,4,2,No,Married,4,3,0,5,0,07-08-2010,No
+1839,56,Male,Marketing,Human Resources,21848,34,4,2,3,No,Single,0,45,43,5,0,21-01-2023,No
+1200,33,Male,Marketing,Sales Representative,14216,37,4,2,3,No,Single,6,52,16,1,0,20-11-2018,No
+1134,51,Male,IT,Human Resources,22329,26,3,1,4,No,Single,3,55,14,4,0,10-02-2022,No
+1027,52,Female,IT,Manufacturing Director,4709,27,,1,3,Yes,Single,2,57,13,4,0,13-07-2010,No
+1880,21,Male,Marketing,Manufacturing Director,6360,12,3,2,3,Yes,Single,5,40,7,3,0,06-05-2011,No
+1230,37,Male,Marketing,Sales Executive,5785,19,4,3,3,No,Single,5,57,18,0,0,02-08-2007,No
+1489,43,Female,IT,Manufacturing Director,12095,4,5,1,3,No,Single,7,34,16,4,0,30-09-2020,No
+1772,18,Male,Finance,Research Scientist,13462,38,4,4,3,No,Single,1,42,39,1,0,23-04-2011,No
+1378,33,Female,Marketing,Research Scientist,15607,23,1,4,3,No,Single,3,6,21,0,0,20-11-2015,Yes
+1288,40,Female,Research & Development,Sales Representative,9414,10,3,2,3,No,Married,6,13,24,5,0,17-11-2018,No
+1418,30,Male,Sales,Sales Representative,17635,39,3,1,3,No,Married,2,11,10,2,0,20-08-2023,No
+1674,44,Male,Finance,Research Director,15839,22,4,2,3,No,Married,2,17,36,2,1,26-02-2015,No
+1391,25,Female,Finance,Research Director,6644,15,3,3,3,No,Single,4,29,6,2,1,15-09-2016,No
+1592,28,Male,Marketing,Sales Executive,16778,14,4,4,3,No,Married,6,29,34,4,0,03-01-2024,No
+1498,56,Female,Sales,Laboratory Technician,29720,12,3,4,2,No,Married,0,47,7,3,0,14-08-2022,No
+1138,32,Female,Human Resources,Research Director,4250,2,4,4,3,Yes,Married,2,12,6,0,0,26-08-2016,No
+1062,33,Female,Human Resources,Manager,19260,15,4,3,3,Yes,Single,5,26,23,0,0,19-03-2013,No
+1471,51,Male,IT,Research Director,14881,5,2,3,2,No,Married,0,17,13,3,0,05-05-2016,No
+1647,40,Female,Finance,Sales Executive,28764,32,3,3,2,Yes,Single,7,44,30,2,0,24-06-2021,No
+1128,42,Female,Finance,Healthcare Representative,20952,12,3,1,4,No,Married,3,33,14,4,0,28-12-2011,No
+1976,22,Male,Finance,Manager,28084,31,3,1,3,No,Married,2,5,6,3,0,07-02-2014,No
+1520,33,Female,IT,Human Resources,14230,0,2,2,3,No,Single,4,54,18,3,1,26-09-2018,No
+1838,18,Female,Marketing,Research Director,9780,2,3,1,3,No,Married,0,54,19,4,0,13-04-2012,No
+1962,53,Male,Finance,Human Resources,25229,13,3,4,3,No,Married,6,51,24,4,1,28-12-2013,No
+1064,35,Female,IT,Sales Representative,16392,14,5,3,4,No,Single,1,54,20,2,0,01-03-2017,No
+1812,46,Female,IT,Healthcare Representative,10380,16,,2,3,No,Married,2,54,34,0,0,25-09-2012,No
+1014,48,Male,Human Resources,Laboratory Technician,20450,21,4,4,3,Yes,Single,1,36,39,4,1,30-03-2016,No
+1156,23,Female,IT,Sales Representative,28014,3,2,4,3,No,Married,4,17,33,2,0,22-05-2005,No
+1040,24,Female,Human Resources,Laboratory Technician,11841,15,4,3,3,No,Married,5,29,23,5,0,29-01-2016,No
+1492,49,Female,Human Resources,Sales Representative,6953,11,2,3,3,No,Married,3,42,21,1,1,08-12-2022,No
+1379,29,Female,Human Resources,Human Resources,16312,11,3,3,4,No,Single,6,49,29,0,0,12-10-2011,No
+1187,34,Female,Human Resources,Research Scientist,5483,38,5,1,3,No,Single,7,27,10,3,0,07-03-2012,No
+1763,57,Female,Finance,Laboratory Technician,4619,34,4,3,4,No,Single,4,56,18,0,0,09-09-2008,No
+1216,21,Female,Sales,Healthcare Representative,24024,17,3,3,3,No,Married,1,39,14,3,0,07-02-2020,No
+1791,37,Female,Research & Development,Human Resources,4476,37,2,2,3,No,Married,4,8,30,4,0,11-01-2018,No
+1052,33,Male,IT,Sales Representative,28955,15,3,1,3,No,Single,5,3,9,0,0,02-01-2015,No
+1878,41,Female,Research & Development,Sales Representative,20383,23,4,3,3,No,Divorced,1,18,24,2,0,01-12-2021,No
+1337,31,Female,Sales,Laboratory Technician,18094,3,1,4,3,No,Married,1,36,7,5,1,13-12-2018,No
+1748,31,Female,Marketing,Research Director,27821,14,2,,4,No,Single,2,23,24,4,0,03-03-2021,No
+1719,43,Male,Research & Development,Research Scientist,14821,26,3,,2,No,Single,1,13,3,3,0,21-01-2007,No
+1724,51,Male,Sales,Laboratory Technician,8011,11,2,2,3,No,Married,3,58,1,1,1,04-12-2016,Yes
+1295,39,Male,IT,Human Resources,24364,28,3,1,3,No,Divorced,1,15,20,3,0,05-12-2005,No
+1701,43,Female,Research & Development,Sales Executive,12646,1,,1,2,No,Married,7,24,34,1,0,11-01-2006,No
+1251,38,Male,IT,Manufacturing Director,13829,7,3,3,2,Yes,Married,2,3,43,4,1,16-01-2011,No
+1726,48,Male,Sales,Sales Executive,16658,34,3,,3,Yes,Single,3,24,25,2,0,11-07-2007,Yes
+1461,23,Male,Marketing,Manufacturing Director,2075,17,2,2,2,No,Married,1,14,2,1,0,09-03-2006,No
+1455,41,Female,Marketing,Sales Executive,5826,7,3,2,3,No,Married,1,22,34,1,0,03-10-2018,No
+1996,40,Female,Sales,Sales Representative,25922,13,3,4,3,No,Single,0,7,34,0,0,03-04-2010,No
+1815,53,Female,Sales,Laboratory Technician,3612,10,3,1,3,Yes,Single,5,48,5,4,0,20-02-2012,No
+1862,23,Female,Research & Development,Human Resources,18164,7,3,4,3,Yes,Single,1,50,32,4,0,01-05-2008,No
+1269,42,Female,Marketing,Healthcare Representative,16587,28,3,3,3,Yes,Single,2,7,1,3,0,21-12-2019,No
+1201,56,Male,Marketing,Sales Representative,13513,38,2,3,3,No,Single,1,32,14,3,0,19-06-2021,No
+1161,45,Female,Marketing,Manufacturing Director,2728,8,4,3,4,No,Single,1,35,21,4,0,07-08-2017,No
+1555,39,Female,Human Resources,Research Scientist,16393,21,4,1,4,No,Divorced,5,48,2,3,1,06-06-2007,No
+1729,45,Male,Finance,Manager,13615,12,3,3,3,No,Single,4,4,34,0,0,10-01-2017,No
+1401,50,Male,Marketing,Research Scientist,21285,30,4,4,3,Yes,Single,0,17,7,0,0,05-02-2019,No
+1702,25,Female,Research & Development,Healthcare Representative,9762,21,2,2,2,No,Married,3,12,19,2,0,05-04-2016,No
+1476,53,Male,Finance,Human Resources,9193,9,2,2,3,No,Married,4,3,4,2,0,29-12-2018,Yes
+1821,45,Male,Sales,Sales Representative,21723,26,3,1,4,No,Married,5,22,15,0,0,23-12-2007,No
+1771,59,Male,Research & Development,Sales Representative,8211,27,3,4,4,No,Single,3,10,23,5,0,28-10-2009,No
+1105,51,Female,Research & Development,Healthcare Representative,20024,25,1,1,3,No,Single,7,48,41,3,0,17-09-2021,Yes
+1565,27,Female,Research & Development,Manufacturing Director,19858,11,,4,3,No,Married,3,57,21,3,0,13-08-2014,No
+1389,24,Female,IT,Manager,26495,25,3,2,4,Yes,Single,7,47,21,3,0,01-06-2017,Yes
+1001,50,Female,IT,Research Director,2948,33,3,1,3,Yes,Divorced,4,2,39,4,0,21-05-2020,No
+1937,24,Male,Human Resources,Manager,18067,12,2,1,3,No,Single,4,54,25,1,0,21-08-2020,Yes
+1982,40,Female,IT,Research Scientist,27985,39,4,2,4,No,Divorced,4,54,19,2,0,12-02-2018,Yes
+1561,19,Female,Research & Development,Manufacturing Director,5274,26,3,2,3,No,Single,3,36,42,1,0,05-10-2006,No
+1080,57,Male,Human Resources,Human Resources,10855,35,4,4,3,Yes,Married,4,5,40,0,0,23-02-2014,No
+1205,29,Female,IT,Research Director,14788,38,2,4,1,No,Single,5,18,21,4,0,15-10-2017,No
+1034,55,Male,Sales,Manufacturing Director,2587,9,3,4,3,No,Single,1,14,4,2,1,27-07-2023,No
+1775,57,Male,Research & Development,Sales Executive,28358,37,1,3,2,No,Single,4,36,36,4,0,15-07-2018,No
+1508,29,Female,Sales,Laboratory Technician,17882,26,2,4,3,No,Married,0,20,14,5,0,01-02-2018,No
+1427,51,Female,Marketing,Healthcare Representative,5905,23,4,4,3,No,Single,4,43,4,4,0,13-07-2006,No
+1454,43,Female,IT,Manager,10619,18,2,2,4,No,Divorced,1,40,0,1,0,23-12-2020,No
+1366,37,Female,Finance,Research Scientist,4418,33,3,2,3,No,Single,1,19,33,5,0,16-06-2009,No
+1091,51,Male,Human Resources,Sales Executive,12507,39,3,2,3,Yes,Married,1,30,2,1,0,04-06-2020,No
+1339,58,Male,Marketing,Healthcare Representative,15083,24,3,2,3,No,Divorced,3,53,13,5,0,07-02-2020,Yes
+1897,20,Female,Sales,Manager,28815,13,4,3,4,Yes,Single,0,27,11,3,0,25-03-2018,No
+1564,55,Male,IT,Human Resources,4591,1,2,4,4,No,Single,3,34,20,2,0,22-12-2013,No
+1345,28,Female,IT,Healthcare Representative,13162,28,3,1,2,No,Married,4,59,1,5,0,03-06-2020,No
+1776,35,Male,Finance,Manufacturing Director,13142,20,3,4,3,No,Single,4,49,10,4,0,30-12-2017,No
+1241,42,Male,Research & Development,Laboratory Technician,26569,6,2,1,3,Yes,Single,3,56,27,1,0,07-04-2022,No
+1013,49,Male,IT,Healthcare Representative,28329,23,5,2,3,No,Married,4,34,5,3,0,22-06-2020,No
+1315,45,Female,Marketing,Laboratory Technician,17833,2,3,1,3,No,Single,1,29,4,0,0,18-10-2021,No
+1600,43,Male,Human Resources,Human Resources,11434,5,3,3,3,Yes,Divorced,7,10,13,1,0,12-07-2009,No
+1387,52,Male,IT,Sales Executive,29634,27,4,4,3,Yes,Single,7,3,11,0,0,08-05-2016,No
+1273,58,Female,Human Resources,Laboratory Technician,15003,33,4,2,4,Yes,Single,4,16,22,3,0,08-07-2021,No
+1166,31,Female,IT,Healthcare Representative,22219,12,2,3,3,No,Married,5,18,40,3,1,21-03-2017,No
+1840,30,Male,Marketing,Sales Representative,23787,11,2,4,3,No,Married,1,29,2,2,0,05-12-2023,No
+1992,26,Female,Sales,Human Resources,25090,9,5,4,4,No,Single,0,8,35,0,0,16-10-2023,No
+1646,37,Female,Finance,Sales Representative,26598,5,1,2,3,Yes,Single,6,45,14,4,0,14-09-2014,No
+1818,45,Female,Finance,Healthcare Representative,13014,28,4,2,3,Yes,Divorced,5,42,40,5,0,13-06-2006,No
+1484,37,Male,Human Resources,Healthcare Representative,16939,28,3,2,4,No,Single,1,40,25,0,0,20-02-2016,No
+1980,42,Male,Human Resources,Human Resources,18925,11,3,2,3,No,Single,2,10,27,2,0,28-01-2022,No
+1504,29,Female,Sales,Sales Executive,16910,16,3,1,4,No,Married,6,48,26,2,0,20-04-2011,No
+1831,28,Male,Research & Development,Sales Executive,6339,9,4,4,3,No,Married,6,16,25,1,0,14-05-2019,No
+1243,45,Male,Finance,Sales Executive,28868,13,3,4,3,No,Married,4,36,43,4,0,20-07-2015,No
+1566,27,Male,Human Resources,Sales Representative,8174,4,3,1,3,No,Single,0,8,2,4,0,31-12-2017,No
+1875,39,Male,Finance,Manager,4404,12,2,3,3,No,Single,6,2,33,1,0,28-07-2009,No
+1562,38,Male,Human Resources,Sales Executive,24042,18,2,3,2,Yes,Single,0,24,10,4,0,27-10-2009,No
+1686,35,Male,Sales,Human Resources,23241,7,2,3,2,No,Married,7,53,15,5,0,15-11-2009,Yes
+1189,30,Male,Marketing,Human Resources,10270,18,3,1,3,No,Married,0,5,10,2,0,29-10-2005,No
+1782,23,Male,Sales,Manufacturing Director,26742,15,3,4,3,No,Married,0,5,18,4,0,21-12-2012,No
+1699,21,Female,IT,Sales Executive,12541,15,2,4,2,No,Married,0,58,1,0,0,14-07-2023,No
+1475,50,Female,Research & Development,Laboratory Technician,16829,11,2,1,3,Yes,Married,4,20,30,1,0,06-07-2019,No
+1681,23,Male,Sales,Research Scientist,24034,13,2,4,3,No,Married,1,11,2,3,0,29-09-2016,No
+1510,59,Female,Marketing,Laboratory Technician,13361,11,3,1,2,No,Married,6,52,8,3,0,01-05-2020,No
+1058,49,Female,Human Resources,Research Scientist,9139,25,3,4,3,No,Married,6,44,28,0,0,14-05-2007,No
+1474,44,Male,Research & Development,Research Director,3598,9,2,1,3,Yes,Single,2,45,9,2,0,30-09-2005,Yes
+1560,40,Female,Sales,Healthcare Representative,15323,25,5,3,4,No,Divorced,4,18,25,2,0,20-06-2019,No
+1856,28,Male,Human Resources,Research Director,,27,5,2,3,Yes,Single,4,49,11,1,0,12-12-2009,No
+1747,31,Male,Marketing,Laboratory Technician,8987,6,1,3,4,No,Married,3,46,43,1,0,27-05-2023,No
+1252,25,Male,Sales,Human Resources,21995,11,3,2,3,No,Married,3,51,31,5,1,02-12-2007,No
+1021,33,Male,Sales,Sales Executive,14952,11,4,3,4,No,Divorced,7,17,20,3,0,03-11-2015,Yes
+1313,29,Female,Research & Development,Sales Executive,,2,2,4,3,Yes,Married,6,12,20,2,1,13-05-2022,No
+1459,22,Male,Human Resources,Manager,27001,19,3,2,2,No,Married,5,22,17,5,0,27-04-2019,No
+1160,59,Male,Sales,Manufacturing Director,12663,9,2,3,4,No,Married,4,27,35,1,0,01-10-2008,No
+1276,37,Female,Sales,Sales Executive,8983,2,3,1,3,Yes,Single,3,1,33,3,0,14-12-2011,Yes
+1955,43,Male,Marketing,Research Scientist,21880,36,3,1,3,No,Married,3,55,33,5,1,05-06-2021,No
+1191,44,Female,IT,Manufacturing Director,27572,1,3,4,3,Yes,Single,6,46,26,2,0,22-08-2020,No
+1385,23,Male,Research & Development,Sales Representative,26520,22,1,3,3,No,Married,0,1,23,4,0,31-08-2017,No
+1805,50,Female,Marketing,Sales Representative,6178,20,2,1,3,No,Married,4,47,23,4,0,02-03-2008,No
+1413,23,Female,Sales,Sales Representative,26989,0,3,1,3,No,Married,3,8,28,4,0,29-09-2014,No
+1491,54,Female,Finance,Research Scientist,23917,22,3,,3,No,Divorced,1,24,26,4,0,16-11-2013,No
+1343,39,Male,Finance,Laboratory Technician,14523,26,3,2,3,No,Single,5,21,30,5,1,31-07-2018,No
+1769,33,Male,Human Resources,Sales Executive,17355,8,4,4,3,No,Married,1,30,21,1,0,25-05-2011,No
+1308,31,Male,Sales,Research Director,3882,15,4,3,3,No,Single,1,13,32,0,0,07-09-2020,No
+1661,48,Female,Human Resources,Manager,8214,37,3,3,1,No,Divorced,1,4,28,4,0,24-08-2016,No
+1130,41,Female,Human Resources,Sales Executive,11047,2,2,3,3,No,Married,2,28,16,5,0,27-12-2005,No
+1663,26,Male,Marketing,Manufacturing Director,14634,10,3,2,3,No,Divorced,5,33,2,1,0,02-05-2023,No
+1871,26,Female,Sales,Human Resources,15210,22,2,1,3,No,Single,6,57,25,1,0,08-05-2015,No
+1099,23,Female,Research & Development,Manufacturing Director,10230,9,3,2,4,Yes,Single,5,40,17,0,0,10-11-2009,Yes
+1372,35,Female,Research & Development,Laboratory Technician,12083,37,2,1,2,No,Married,7,24,21,2,0,09-04-2009,No
+1087,31,Male,Research & Development,Human Resources,8995,17,3,2,3,Yes,Single,3,58,27,3,0,21-06-2010,No
+1458,53,Male,Marketing,Research Scientist,16497,13,2,4,3,No,Single,3,57,11,4,0,28-08-2013,No
+1330,40,Female,Finance,Research Scientist,17764,2,3,1,3,No,Single,3,29,9,5,0,14-02-2021,No
+1214,48,Female,Finance,Sales Representative,24505,28,4,4,3,Yes,Married,7,3,23,0,0,10-08-2009,No
+1466,24,Female,Finance,Research Director,2949,14,3,3,3,Yes,Single,2,44,34,2,0,11-09-2023,No
+1121,46,Male,Marketing,Human Resources,19294,23,3,4,3,No,Single,5,18,38,4,0,12-12-2012,No
+1614,46,Female,IT,Manager,18000,8,4,3,3,No,Single,3,2,25,1,0,17-11-2023,No
+1020,39,Female,Human Resources,Research Scientist,26655,10,3,4,4,No,Divorced,2,20,31,0,0,03-10-2016,No
+1700,39,Female,Sales,Research Director,19443,35,2,1,4,Yes,Single,5,17,2,4,0,01-10-2006,No
+1071,25,Female,Human Resources,Research Director,18396,28,2,1,3,Yes,Single,6,14,12,2,1,18-06-2022,No
+1106,50,Female,Marketing,Sales Executive,23232,1,2,,3,No,Married,6,34,23,0,0,01-04-2012,No
+1270,30,Male,Sales,Research Director,7176,20,4,4,4,No,Married,0,5,18,1,0,22-05-2009,No
+1860,58,Female,Finance,Sales Executive,16402,29,2,3,3,Yes,Married,1,52,12,4,0,13-07-2016,Yes
+1435,23,Male,Finance,Human Resources,29744,0,3,3,2,No,Single,4,4,44,0,1,21-03-2012,No
+1102,51,Female,Sales,Research Scientist,8788,19,3,2,2,No,Married,3,22,17,1,1,27-02-2006,No
